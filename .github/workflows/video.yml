@@ -1,0 +1,35 @@
+name: Fabriquer la video
+on:
+  schedule:
+    - cron: "0 6 * * 1,3,5"   # lundi, mercredi, vendredi, 6 h UTC
+  workflow_dispatch:
+    inputs:
+      oui: {description: "Nombre de votes OUI (episodes 2 et 3)", required: false}
+      non: {description: "Nombre de votes NON (episodes 2 et 3)", required: false}
+permissions:
+  contents: write
+concurrency: video
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install playwright numpy && playwright install --with-deps chromium
+      - run: which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: python agent.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OUI: ${{ inputs.oui }}
+          NON: ${{ inputs.non }}
+      - uses: actions/upload-artifact@v4
+        with: {name: video, path: sortie/, if-no-files-found: ignore}
+      - name: Memoriser l'avancement
+        run: |
+          [ -f etat.json ] || exit 0
+          git config user.name agent
+          git config user.email agent@users.noreply.github.com
+          git add etat.json
+          git diff --cached --quiet || (git commit -m "avancement" && git push)
