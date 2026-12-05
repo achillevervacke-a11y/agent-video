@@ -205,6 +205,48 @@
     ]
    ],
    "date": "05/12"
+  },
+  {
+   "numero": 8,
+   "titre": "Le Piège du Carton de Teuf",
+   "univers": "ville",
+   "episode": 1,
+   "serie": 8,
+   "resume": "Dans sa ville en fête, Malo affronte une créature géante faite de cartons empilés. Une règle stricte interdit à quiconque d'écraser du carton. En câlinant un boîtier comme un doudou, Malo désarme la créature et sauve la soirée.",
+   "question": "",
+   "vote": false,
+   "mecanique": "désarmer le monstre par l'affection",
+   "decor": {
+    "pull": "#c8465a",
+    "cheveux": "#b9762f",
+    "porte": "#2f5f6b",
+    "mur": "#9a8087",
+    "facade": "#7d8566",
+    "creature": 2
+   },
+   "sources": [
+    [
+     "Respirer Est Payant 💨",
+     "https://www.youtube.com/watch?v=ft6kS25nneE"
+    ],
+    [
+     "Ma Ville Est Coupée En Deux 🧱",
+     "https://www.youtube.com/watch?v=v0sLOKdOoT4"
+    ],
+    [
+     "Toute Ma Ville Est En Prison ⛓",
+     "https://www.youtube.com/watch?v=uB2xjLwCiis"
+    ],
+    [
+     "Ma Ville Est Un Labyrinthe 🌀",
+     "https://www.youtube.com/watch?v=_TXzZzNMDBM"
+    ],
+    [
+     "Ma Ville Sous Le Volcan 🌋",
+     "https://www.youtube.com/watch?v=SEugzzD2xAM"
+    ]
+   ],
+   "date": "05/12"
   }
  ]
 }

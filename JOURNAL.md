@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 8 | 05/12 | Le Piège du Carton de Teuf | ville | 1 | non |
 | 7 | 05/12 | NE RALLUME PAS | foret | 1 | non |
 | 6 | 05/12 | Le Larsen Piégé | ville | 1 | non |
 | 5 | 05/12 | Le Piège en Carton | maison | 1 | non |
