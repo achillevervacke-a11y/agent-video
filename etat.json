@@ -1,1 +1,58 @@
-{"position": 3, "resume": "Seul chez lui, Sacha entend son voisin blessé appeler à l'aide derrière la porte. Il refuse de parler pour obéir à la règle stricte fixée par sa mère. Mais un mystérieux SMS reçu sur son téléphone va tout faire basculer.", "question": "Sacha a-t-il bien fait de se taire ?", "decor": {"pull": "#3f8fd0", "cheveux": "#16131a", "porte": "#4d3b73", "mur": "#9a8087", "facade": "#8a6f6a", "creature": 1}, "historique": ["Un enfant reste seul chez lui avec une règle stricte transmise par sa mère. Dans la nuit, une créature terrifiante imite la voix de sa mère derrière la porte d'entrée. Il comprend le piège trop tard lorsque le monstre utilise sa propre voix.", "La Lanterne : Seul chez lui, Sacha entend son voisin blessé appeler à l'aide derrière la porte. Il refuse de parler pour obéir à la règle stricte fixée par sa mère. Mais un mystérieux SMS reçu sur son téléphone va tout faire basculer."]}
+{
+ "journal": [
+  {
+   "numero": 1,
+   "titre": "Histoire",
+   "univers": "maison",
+   "episode": 1,
+   "serie": 1,
+   "resume": "Un enfant reste seul chez lui avec une règle stricte transmise par sa mère. Dans la nuit, une créature terrifiante imite la voix de sa mère derrière la porte d'entrée. Il comprend le piège trop tard lorsque le monstre utilise sa propre voix.",
+   "question": "",
+   "vote": false,
+   "mecanique": "",
+   "decor": null,
+   "date": ""
+  },
+  {
+   "numero": 2,
+   "titre": "La Lanterne",
+   "univers": "maison",
+   "episode": 1,
+   "serie": 2,
+   "resume": "La Lanterne : Seul chez lui, Sacha entend son voisin blessé appeler à l'aide derrière la porte. Il refuse de parler pour obéir à la règle stricte fixée par sa mère. Mais un mystérieux SMS reçu sur son téléphone va tout faire basculer.",
+   "question": "Sacha a-t-il bien fait de se taire ?",
+   "vote": false,
+   "mecanique": "",
+   "decor": {
+    "pull": "#3f8fd0",
+    "cheveux": "#16131a",
+    "porte": "#4d3b73",
+    "mur": "#9a8087",
+    "facade": "#8a6f6a",
+    "creature": 1
+   },
+   "date": ""
+  },
+  {
+   "numero": 3,
+   "titre": "La règle du haut-parleur",
+   "univers": "ecole",
+   "episode": 1,
+   "serie": 3,
+   "resume": "Lina se retrouve bloquée en colle du soir dans sa classe avec deux camarades. Une règle écrite au tableau interdisait de regarder le haut-parleur de la pièce. Une créature terrifiante à tête de haut-parleur apparaît alors pour forcer son regard.",
+   "question": "Lina doit-elle ouvrir les yeux ?",
+   "vote": true,
+   "mecanique": "Piège vocal cherchant à forcer le regard de l'élève.",
+   "decor": {
+    "pull": "#c8465a",
+    "cheveux": "#3b2417",
+    "porte": "#7b3f2a",
+    "mur": "#8d9c9a",
+    "facade": "#8a7a92",
+    "creature": 0
+   },
+   "sources": [],
+   "date": "05/12"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# Journal de mes histoires
+
+Pour en continuer une : Run workflow > « continuer une histoire » > son numéro.
+
+| N° | Date | Titre | Univers | Épisode | Attend un vote |
+|---|---|---|---|---|---|
+| 3 | 05/12 | La règle du haut-parleur | ecole | 1 | oui |
+| 2 |  | La Lanterne | maison | 1 | non |
+| 1 |  | Histoire | maison | 1 | non |
