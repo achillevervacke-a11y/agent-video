@@ -247,6 +247,95 @@
     ]
    ],
    "date": "05/12"
+  },
+  {
+   "numero": 9,
+   "titre": "Le point de côté du Père Noël",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 9,
+   "resume": "Dans sa ville, il faut courir plus vite que le Père Noël pour avoir un cadeau. Léo, paresseux, s'entraîne pour le vélo de sa sœur Mia, rattrape le Père Noël épuisé et prend sa place.",
+   "question": "",
+   "vote": false,
+   "mecanique": "course contre le Père Noël, tendance huss huss",
+   "decor": {
+    "personnages": {
+     "moi": {
+      "peau": "#f0bd92",
+      "haut": "#ffc93a",
+      "bas": "#3566b8",
+      "cheveux": "#6a3f24",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": [
+       "lunettes"
+      ]
+     },
+     "soeur": {
+      "peau": "#f0bd92",
+      "haut": "#ff6f9c",
+      "bas": "#7a4fb0",
+      "cheveux": "#c8742f",
+      "chapeau": "#2747a8",
+      "coiffure": "chignon",
+      "taille": 0.78,
+      "accessoires": []
+     },
+     "voisin": {
+      "peau": "#b87a4e",
+      "haut": "#39b878",
+      "bas": "#2b2d44",
+      "cheveux": "#1d1512",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": [
+       "casquette",
+       "chaine"
+      ]
+     },
+     "boulangere": {
+      "peau": "#f0bd92",
+      "haut": "#ffffff",
+      "bas": "#8a3f5a",
+      "cheveux": "#e8c05a",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 1.0,
+      "accessoires": [
+       "toque"
+      ]
+     },
+     "noel": {
+      "peau": "#f0bd92",
+      "haut": "#ffc93a",
+      "bas": "#3566b8",
+      "cheveux": "#f4f4f8",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.15,
+      "accessoires": [
+       "pere_noel"
+      ]
+     },
+     "moinoel": {
+      "peau": "#f0bd92",
+      "haut": "#ffc93a",
+      "bas": "#3566b8",
+      "cheveux": "#6a3f24",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": [
+       "pere_noel",
+       "lunettes"
+      ]
+     }
+    }
+   },
+   "sources": [],
+   "date": "05/12"
   }
  ]
 }
