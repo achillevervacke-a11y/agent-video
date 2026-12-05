@@ -1,23 +1,23 @@
-# Mon agent vidéo (version 1)
-À faire sur un ordinateur, une seule fois.
+# Mon agent vidéo (version 2)
 
-1. Crée un compte sur github.com, puis un dépôt **privé** nommé `agent-video`.
-2. Dans le dépôt : "Add file" > "Upload files". Dépose moteur.html, agent.py, consignes.txt, Poppins-Bold.ttf, LISEZMOI.md. Valide ("Commit changes").
-3. "Add file" > "Create new file". Nom : `.github/workflows/video.yml`. Colle le contenu du fichier video.yml. Valide.
-4. Sur aistudio.google.com, crée une clé API (offre gratuite). N'ajoute pas de carte bancaire.
-5. Dans GitHub : Settings > Secrets and variables > Actions > New repository secret.
-   Nom : `GEMINI_API_KEY`. Valeur : ta clé. Ne la mets jamais dans un fichier et ne l'envoie à personne.
-6. Onglet "Actions" > "Fabriquer la video" > "Run workflow".
-7. Quand c'est vert, ouvre l'exécution et télécharge "video" (un zip avec la vidéo et la légende).
+## Lancer
+Actions > Fabriquer la video > Run workflow, puis choisir :
 
-## Ensuite
-- L'agent tourne lundi, mercredi et vendredi matin, ordinateur éteint.
-- Cycle : 3 histoires complètes, puis une trilogie.
-- Épisodes 2 et 3 : "Run workflow" en indiquant les nombres de OUI et de NON. Sans votes, il attend.
-- Tu regardes la vidéo en entier avant de la publier toi-même.
-- Pour changer le ton : modifie consignes.txt.
+| Choix | Effet |
+|---|---|
+| nouvelle histoire | Veille web, puis une vidéo complète |
+| nouvelle serie | Veille web, puis un épisode 1 avec vote |
+| continuer une histoire | Suite de la dernière, ou du numéro indiqué (voir JOURNAL.md) |
+
+- Pour continuer une série à vote : indique les votes OUI et NON (ou décris la suite dans « idee »).
+- Pour arrêter une histoire : lance simplement une nouvelle.
+- « fin » = auto : la série se termine à l'épisode 3. « non » : elle continue.
+- Lundi, mercredi, vendredi : une nouvelle histoire complète, sans toucher à tes séries.
+
+## Univers
+maison (suspense), ecole (mystère), foret (survie), atelier (machine absurde).
+En automatique, les deux derniers utilisés sont écartés.
 
 ## Limites
-- Un seul univers pour l'instant (la maison la nuit) et une seule voix de narrateur.
-- Les appels à Gemini n'ont pas encore été testés en vrai. En cas d'échec (croix rouge), copie le message d'erreur à Claude.
-- Quotas gratuits et noms de modèles peuvent changer. Les textes envoyés à l'offre gratuite servent à Google pour améliorer ses produits.
+- La veille utilise la recherche Google : elle ne regarde pas les vidéos TikTok. Les pages trouvées sont listées dans legende.txt.
+- Regarde chaque vidéo en entier avant de la publier.

@@ -4,8 +4,25 @@ on:
     - cron: "0 6 * * 1,3,5"   # lundi, mercredi, vendredi, 6 h UTC
   workflow_dispatch:
     inputs:
-      oui: {description: "Nombre de votes OUI (episodes 2 et 3)", required: false}
-      non: {description: "Nombre de votes NON (episodes 2 et 3)", required: false}
+      choix:
+        description: "Que faire ?"
+        type: choice
+        options: ["nouvelle histoire", "nouvelle serie", "continuer une histoire"]
+        default: "nouvelle histoire"
+      numero: {description: "Continuer : numero dans JOURNAL.md (vide = la derniere)", required: false}
+      oui: {description: "Continuer : votes OUI", required: false}
+      non: {description: "Continuer : votes NON", required: false}
+      fin:
+        description: "Continuer : terminer l'histoire ? (auto = fin a l'episode 3)"
+        type: choice
+        options: ["auto", "oui", "non"]
+        default: "auto"
+      univers:
+        description: "Univers (nouvelle histoire)"
+        type: choice
+        options: ["auto", "maison", "ecole", "foret", "atelier"]
+        default: "auto"
+      idee: {description: "Facultatif : ton idee, un lien decrit, ou la suite voulue", required: false}
 permissions:
   contents: write
 concurrency: video
@@ -22,6 +39,11 @@ jobs:
       - run: python agent.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CHOIX: ${{ inputs.choix }}
+          NUMERO: ${{ inputs.numero }}
+          FIN: ${{ inputs.fin }}
+          UNIVERS: ${{ inputs.univers }}
+          IDEE: ${{ inputs.idee }}
           OUI: ${{ inputs.oui }}
           NON: ${{ inputs.non }}
       - uses: actions/upload-artifact@v4
@@ -31,5 +53,5 @@ jobs:
           [ -f etat.json ] || exit 0
           git config user.name agent
           git config user.email agent@users.noreply.github.com
-          git add etat.json
+          git add etat.json JOURNAL.md
           git diff --cached --quiet || (git commit -m "avancement" && git push)
