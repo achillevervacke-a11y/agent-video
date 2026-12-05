@@ -53,6 +53,32 @@
    },
    "sources": [],
    "date": "05/12"
+  },
+  {
+   "numero": 4,
+   "titre": "La Pistache Incassable",
+   "univers": "atelier",
+   "episode": 1,
+   "serie": 4,
+   "resume": "Tom veut ouvrir une pistache récalcitrante avec une presse géante. Une règle stricte l'interdit de cligner des yeux pendant la procédure. Un message l'amène à fauter, provoquant l'explosion de son atelier.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Machine géante pour un mini problème quotidien",
+   "decor": {
+    "pull": "#3f8fd0",
+    "cheveux": "#7a3a22",
+    "porte": "#4d3b73",
+    "mur": "#9a8087",
+    "facade": "#7d8566",
+    "creature": 1
+   },
+   "sources": [
+    [
+     "Bear & Lemmings' Crazy Claw Machine Challenge! | Funny 3D Cartoon",
+     "https://www.youtube.com/watch?v=f42dv_wnSnk"
+    ]
+   ],
+   "date": "05/12"
   }
  ]
 }
