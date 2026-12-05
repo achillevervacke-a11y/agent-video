@@ -20,7 +20,7 @@ on:
       univers:
         description: "Univers (nouvelle histoire)"
         type: choice
-        options: ["auto", "maison", "ecole", "foret", "atelier"]
+        options: ["auto", "ville", "maison", "ecole", "foret", "atelier"]
         default: "auto"
       idee: {description: "Facultatif : ton idee, un lien decrit, ou la suite voulue", required: false}
 permissions:
@@ -29,7 +29,7 @@ concurrency: video
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -15,8 +15,8 @@ Actions > Fabriquer la video > Run workflow, puis choisir :
 - Lundi, mercredi, vendredi : une nouvelle histoire complète, sans toucher à tes séries.
 
 ## Univers
-maison (suspense), ecole (mystère), foret (survie), atelier (machine absurde).
-En automatique, les deux derniers utilisés sont écartés.
+ville (« Dans ma ville, il y a une règle étrange »), maison (suspense), ecole (mystère), foret (survie), atelier (machine absurde).
+En automatique : ville, sauf si c'était la vidéo précédente (alors un autre univers).
 
 ## Limites
 - La veille lit les titres YouTube (secret YOUTUBE_API_KEY, clé « YouTube Data API v3 ») ; elle ne regarde pas les vidéos. Les pages trouvées sont listées dans legende.txt.

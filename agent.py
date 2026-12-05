@@ -10,6 +10,9 @@ MODELES_VOIX = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 COMMUNS = {"calme": "le héros réfléchit ou parle", "peur": "le héros effrayé ou stupéfait",
            "tel": "gros plan sur le téléphone qui affiche le message", "danger": "plan menaçant en lumière rouge"}
 UNIVERS = {
+ "ville": {"genre": "histoire « Dans ma ville, il y a une règle étrange » : un jeune habitant affronte la règle et une créature, tension puis idée maligne", "plans": dict(COMMUNS,
+    large="la rue du village en fête avec le héros et les habitants", pancarte="gros plan sur la stèle où la règle est gravée",
+    foule="les habitants rassemblés, qui prennent peur", creature="la créature géante au bout de la rue, face au héros")},
  "maison": {"genre": "suspense : un enfant seul chez lui la nuit", "plans": {
     "ext": "la maison vue de dehors, la nuit", "depart": "dans le salon, un parent et l'enfant près de la porte",
     "horloge": "gros plan sur l'horloge", "toc": "la porte tremble, on frappe (texte = TOC. TOC. TOC.)",
@@ -62,10 +65,10 @@ def appel(modeles, corps, complet=False, bloquant=True):
     if not bloquant: return None
     sys.exit("Aucun modèle n'a répondu. " + erreur)
 
-RECHERCHES = {"maison": "histoire effrayante animation", "ecole": "histoire école mystère animation",
+RECHERCHES = {"ville": "histoire roblox dans ma ville", "maison": "histoire effrayante animation", "ecole": "histoire école mystère animation",
               "foret": "histoire camping forêt animation", "atelier": "machine géante animation drôle"}
 
-RECHERCHES_LARGES = {"maison": "histoire qui fait peur", "ecole": "histoire à l'école",
+RECHERCHES_LARGES = {"ville": "histoire roblox français", "maison": "histoire qui fait peur", "ecole": "histoire à l'école",
                      "foret": "histoire en forêt", "atelier": "machine géante"}
 
 def veille_youtube(univers):
@@ -282,10 +285,11 @@ def main():
         d = e.get("decor") or decor()
     else:
         serie, episode = numero, 1; vote = "serie" in choix
-        recents = [x["univers"] for x in journal[-2:]]
-        univers = env("UNIVERS") if env("UNIVERS") in UNIVERS else random.choice([u for u in UNIVERS if u not in recents])
+        recents = [x["univers"] for x in journal[-1:]]
+        univers = env("UNIVERS") if env("UNIVERS") in UNIVERS else ("ville" if "ville" not in recents else random.choice([u for u in UNIVERS if u not in recents]))
         etiquette = "Épisode 1" if vote else "Histoire complète"
         mission = (f"nouvelle histoire, héros : {random.choice(HEROS)}. "
+                   + ("La toute première phrase commence par « Dans ma ville, ». " if univers == "ville" else "")
                    + ("Épisode 1 d'une série : arrête en plein suspense avant la question." if vote else "Histoire complète avec une chute surprenante."))
         d = decor()
     deja = [x["titre"] + " : " + x["resume"][:200] for x in journal[-15:]]
