@@ -79,6 +79,48 @@
     ]
    ],
    "date": "05/12"
+  },
+  {
+   "numero": 5,
+   "titre": "Le Piège en Carton",
+   "univers": "maison",
+   "episode": 1,
+   "serie": 5,
+   "resume": "Sacha se retrouve seul chez lui la nuit avec la consigne stricte de ne toucher à aucun carton. Un mystérieux SMS l'incite à ouvrir la porte car un monstre de carton attend dehors sous la pluie. Il comprend trop tard que la vraie menace est déjà coincée à l'intérieur avec lui.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Le monstre attire l'attention à l'extérieur.",
+   "decor": {
+    "pull": "#52a870",
+    "cheveux": "#3b2417",
+    "porte": "#3f6a42",
+    "mur": "#8d9c9a",
+    "facade": "#8a7a92",
+    "creature": 2
+   },
+   "sources": [
+    [
+     "Pourquoi c'est horrible de naître dans une famille nombreuse",
+     "https://www.youtube.com/watch?v=kvwlDmgujsg"
+    ],
+    [
+     "pourquoi c’est horrible de naître à la campagne ?  🚜￼",
+     "https://www.youtube.com/watch?v=5cuq0JHZeow"
+    ],
+    [
+     "Pourquoi c’est horrible de naître bègue 😬",
+     "https://www.youtube.com/watch?v=vLEOpYxnkRU"
+    ],
+    [
+     "CETTE JOUEUSE ROBLOX EST MORTE !! 💀 #roblox #horreur",
+     "https://www.youtube.com/watch?v=g092JgsMu0I"
+    ],
+    [
+     "Dans cette ville, ne lui dis JAMAIS ton prénom… 😨",
+     "https://www.youtube.com/watch?v=C59ldy9XZ68"
+    ]
+   ],
+   "date": "05/12"
   }
  ]
 }

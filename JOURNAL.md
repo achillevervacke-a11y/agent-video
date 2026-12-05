@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 5 | 05/12 | Le Piège en Carton | maison | 1 | non |
 | 4 | 05/12 | La Pistache Incassable | atelier | 1 | non |
 | 3 | 05/12 | La règle du haut-parleur | ecole | 1 | oui |
 | 2 |  | La Lanterne | maison | 1 | non |
