@@ -65,19 +65,29 @@ def appel(modeles, corps, complet=False, bloquant=True):
 RECHERCHES = {"maison": "histoire effrayante animation", "ecole": "histoire école mystère animation",
               "foret": "histoire camping forêt animation", "atelier": "machine géante animation drôle"}
 
+RECHERCHES_LARGES = {"maison": "histoire qui fait peur", "ecole": "histoire à l'école",
+                     "foret": "histoire en forêt", "atelier": "machine géante"}
+
 def veille_youtube(univers):
     """Les vidéos courtes les plus vues des 30 derniers jours sur le thème (API officielle YouTube)."""
     cle = os.environ.get("YOUTUBE_API_KEY", "")
     if not cle: return "", []
     depuis = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z")
-    q = urllib.parse.urlencode({"part": "snippet", "type": "video", "videoDuration": "short", "order": "viewCount", "safeSearch": "strict",
-                                "publishedAfter": depuis, "relevanceLanguage": "fr", "q": RECHERCHES[univers], "maxResults": 15, "key": cle})
-    try:
-        with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/search?" + q, timeout=60) as r:
-            items = json.load(r).get("items", [])
-        videos = [[html.unescape(i["snippet"]["title"]), "https://www.youtube.com/watch?v=" + i["id"]["videoId"]] for i in items]
-    except Exception as e:
-        print("Veille YouTube indisponible :", type(e).__name__, getattr(e, "code", "")); return "", []
+    videos = []
+    # recherche précise d'abord, puis plus large si elle rapporte trop peu
+    for recherche in (RECHERCHES[univers], RECHERCHES_LARGES[univers]):
+        q = urllib.parse.urlencode({"part": "snippet", "type": "video", "videoDuration": "short", "order": "viewCount", "safeSearch": "strict",
+                                    "publishedAfter": depuis, "relevanceLanguage": "fr", "q": recherche, "maxResults": 15, "key": cle})
+        try:
+            with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/search?" + q, timeout=60) as r:
+                items = json.load(r).get("items", [])
+        except Exception as e:
+            print("Veille YouTube indisponible :", type(e).__name__, getattr(e, "code", "")); break
+        for i in items:
+            v = [html.unescape(i["snippet"]["title"]), "https://www.youtube.com/watch?v=" + i["id"]["videoId"]]
+            if v not in videos: videos.append(v)
+        if len(videos) >= 8: break
+    print(f"Veille YouTube : {len(videos)} vidéos trouvées")
     if not videos: return "", []
     return ("Titres de vidéos courtes très vues récemment (repère les mécaniques d'accroche, ne copie aucun titre ni histoire) :\n"
             + "\n".join("- " + t for t, _ in videos)), videos[:5]
