@@ -1,5 +1,5 @@
 """Agent vidéo : histoire (Gemini) -> voix (Gemini TTS) -> animation 3D -> MP4."""
-import base64, datetime, io, json, os, random, subprocess, sys, time, wave, urllib.request, urllib.error
+import base64, datetime, html, io, json, os, random, subprocess, sys, time, wave, urllib.parse, urllib.request, urllib.error
 import numpy as np
 from playwright.sync_api import sync_playwright
 
@@ -62,8 +62,30 @@ def appel(modeles, corps, complet=False, bloquant=True):
     if not bloquant: return None
     sys.exit("Aucun modèle n'a répondu. " + erreur)
 
+RECHERCHES = {"maison": "histoire effrayante animation", "ecole": "histoire école mystère animation",
+              "foret": "histoire camping forêt animation", "atelier": "machine géante animation drôle"}
+
+def veille_youtube(univers):
+    """Les vidéos courtes les plus vues des 30 derniers jours sur le thème (API officielle YouTube)."""
+    cle = os.environ.get("YOUTUBE_API_KEY", "")
+    if not cle: return "", []
+    depuis = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z")
+    q = urllib.parse.urlencode({"part": "snippet", "type": "video", "videoDuration": "short", "order": "viewCount", "safeSearch": "strict",
+                                "publishedAfter": depuis, "relevanceLanguage": "fr", "q": RECHERCHES[univers], "maxResults": 15, "key": cle})
+    try:
+        with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/search?" + q, timeout=60) as r:
+            items = json.load(r).get("items", [])
+        videos = [[html.unescape(i["snippet"]["title"]), "https://www.youtube.com/watch?v=" + i["id"]["videoId"]] for i in items]
+    except Exception as e:
+        print("Veille YouTube indisponible :", type(e).__name__, getattr(e, "code", "")); return "", []
+    if not videos: return "", []
+    return ("Titres de vidéos courtes très vues récemment (repère les mécaniques d'accroche, ne copie aucun titre ni histoire) :\n"
+            + "\n".join("- " + t for t, _ in videos)), videos[:5]
+
 def veille(univers, deja, idee):
-    """Cherche sur le web ce qui fait parler, pour s'en inspirer sans copier."""
+    """Cherche ce qui fait parler, pour s'en inspirer sans copier."""
+    texte, sources = veille_youtube(univers)
+    if sources: return texte, sources
     prompt = f"""Cherche sur le web les histoires courtes, formats et tendances de vidéos (TikTok, Shorts, Reels, Roblox) qui font parler en ce moment
 et qui peuvent inspirer une vidéo de ce genre : {UNIVERS[univers]["genre"]}. {('Piste du créateur : ' + idee) if idee else ''}
 Déjà utilisé, à éviter : {'; '.join(deja) or 'rien'}.

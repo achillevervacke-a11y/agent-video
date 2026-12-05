@@ -19,5 +19,5 @@ maison (suspense), ecole (mystère), foret (survie), atelier (machine absurde).
 En automatique, les deux derniers utilisés sont écartés.
 
 ## Limites
-- La veille utilise la recherche Google : elle ne regarde pas les vidéos TikTok. Les pages trouvées sont listées dans legende.txt.
+- La veille lit les titres YouTube (secret YOUTUBE_API_KEY, clé « YouTube Data API v3 ») ; elle ne regarde pas les vidéos. Les pages trouvées sont listées dans legende.txt.
 - Regarde chaque vidéo en entier avant de la publier.
