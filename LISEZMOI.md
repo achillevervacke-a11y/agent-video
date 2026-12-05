@@ -14,9 +14,11 @@ Actions > Fabriquer la video > Run workflow, puis choisir :
 - « fin » = auto : la série se termine à l'épisode 3. « non » : elle continue.
 - Lundi, mercredi, vendredi : une nouvelle histoire complète, sans toucher à tes séries.
 
-## Univers
-ville (« Dans ma ville, il y a une règle étrange »), maison (suspense), ecole (mystère), foret (survie), atelier (machine absurde).
-En automatique : ville, sauf si c'était la vidéo précédente (alors un autre univers).
+## Styles
+- auto / libre (nouveau) : l'IA compose chaque scène elle-même (lieux, personnages, actions, caméra, objets inventés).
+- ville, maison, ecole, foret, atelier : ancien moteur à plans fixes.
+- « scenario » = noel : fabrique la vidéo de Noël déjà écrite.
+- Les expressions à la mode sont dans tendances.txt : change-les quand elles sont passées.
 
 ## Limites
 - La veille lit les titres YouTube (secret YOUTUBE_API_KEY, clé « YouTube Data API v3 ») ; elle ne regarde pas les vidéos. Les pages trouvées sont listées dans legende.txt.

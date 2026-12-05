@@ -20,8 +20,13 @@ on:
       univers:
         description: "Univers (nouvelle histoire)"
         type: choice
-        options: ["auto", "ville", "maison", "ecole", "foret", "atelier"]
+        options: ["auto", "libre", "ville", "maison", "ecole", "foret", "atelier"]
         default: "auto"
+      scenario:
+        description: "Histoire deja ecrite (aucun = l'IA invente)"
+        type: choice
+        options: ["aucun", "noel"]
+        default: "aucun"
       idee: {description: "Facultatif : ton idee, un lien decrit, ou la suite voulue", required: false}
 permissions:
   contents: write
@@ -45,6 +50,7 @@ jobs:
           FIN: ${{ inputs.fin }}
           UNIVERS: ${{ inputs.univers }}
           IDEE: ${{ inputs.idee }}
+          SCENARIO: ${{ inputs.scenario }}
           OUI: ${{ inputs.oui }}
           NON: ${{ inputs.non }}
       - uses: actions/upload-artifact@v4
