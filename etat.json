@@ -396,6 +396,80 @@
     ]
    ],
    "date": "05/12"
+  },
+  {
+   "numero": 11,
+   "titre": "La Baguette du Champion 🥖",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 11,
+   "resume": "Dans une ville où le pain se mérite au sport, Noé veut absolument son petit-déjeuner. Il affronte le champion Hector dans un défi physique extrême en portant un sac géant. Après une incroyable victoire fêtée au son de Tchiki, Noé découvre la surprenante vérité sur son trophée.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Battre le champion de sport pour obtenir la baguette.",
+   "decor": {
+    "personnages": {
+     "noe": {
+      "peau": "#ffcc99",
+      "haut": "#ff4444",
+      "bas": "#224488",
+      "cheveux": "#442200",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 0.95,
+      "accessoires": []
+     },
+     "hector": {
+      "peau": "#e0ac69",
+      "haut": "#ffbb00",
+      "bas": "#111111",
+      "cheveux": "#111111",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.1,
+      "accessoires": [
+       "casquette",
+       "chaine"
+      ]
+     },
+     "boulanger": {
+      "peau": "#ffdbac",
+      "haut": "#ffffff",
+      "bas": "#666666",
+      "cheveux": "#aaaaaa",
+      "chapeau": "#2747a8",
+      "coiffure": "chignon",
+      "taille": 1.0,
+      "accessoires": [
+       "moustache",
+       "toque"
+      ]
+     }
+    }
+   },
+   "sources": [
+    [
+     "Respirer Est Payant 💨",
+     "https://www.youtube.com/watch?v=ft6kS25nneE"
+    ],
+    [
+     "Ma Ville Est Coupée En Deux 🧱",
+     "https://www.youtube.com/watch?v=v0sLOKdOoT4"
+    ],
+    [
+     "Ma Ville Est En Chocolat 🍫",
+     "https://www.youtube.com/watch?v=Qakqk8g64QA"
+    ],
+    [
+     "Toute Ma Ville Est En Prison ⛓",
+     "https://www.youtube.com/watch?v=uB2xjLwCiis"
+    ],
+    [
+     "Ma Ville Est Un Labyrinthe 🌀",
+     "https://www.youtube.com/watch?v=_TXzZzNMDBM"
+    ]
+   ],
+   "date": "05/12"
   }
  ]
 }

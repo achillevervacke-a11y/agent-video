@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 11 | 05/12 | La Baguette du Champion 🥖 | libre | 1 | non |
 | 10 | 05/12 | Le Sprint de Noël ❄️ | libre | 1 | non |
 | 9 | 05/12 | Le point de côté du Père Noël | libre | 1 | non |
 | 8 | 05/12 | Le Piège du Carton de Teuf | ville | 1 | non |
