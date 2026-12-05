@@ -163,6 +163,48 @@
     ]
    ],
    "date": "05/12"
+  },
+  {
+   "numero": 7,
+   "titre": "NE RALLUME PAS",
+   "univers": "foret",
+   "episode": 1,
+   "serie": 7,
+   "resume": "Yanis et son ami Sam campent en forêt quand leur feu s'éteint subitement dans la nuit. Malgré un SMS anonyme l'incitant à rallumer le foyer, Yanis refuse d'obéir afin de respecter la consigne du parc. La créature à tête de lanterne s'approche alors silencieusement et transmet son étrange pouvoir à Sam.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Une créature pousse à rallumer un feu interdit",
+   "decor": {
+    "pull": "#e0a030",
+    "cheveux": "#7a3a22",
+    "porte": "#2f5f6b",
+    "mur": "#8d9c9a",
+    "facade": "#66798a",
+    "creature": 1
+   },
+   "sources": [
+    [
+     "On a passé une nuit dans cette forêt… vidéo retrouvée 😨🎥 #histoiredhorreur #horreur",
+     "https://www.youtube.com/watch?v=2LJ256IusC0"
+    ],
+    [
+     "What would you do if you get lost in the woods?",
+     "https://www.youtube.com/watch?v=SExh5U-hlcM"
+    ],
+    [
+     "Les Animaux en Camping dans la Forêt 🏕️",
+     "https://www.youtube.com/watch?v=-OSJuh4hT2A"
+    ],
+    [
+     "Bella & Stella Got Scared in the Haunted Forest! 👻🐶 | Funny Dog Story",
+     "https://www.youtube.com/watch?v=15AE0Xt0Aqc"
+    ],
+    [
+     "Interdit D'aller Dans La Forêt 🌲",
+     "https://www.youtube.com/watch?v=Mb70IuPMQ_s"
+    ]
+   ],
+   "date": "05/12"
   }
  ]
 }
