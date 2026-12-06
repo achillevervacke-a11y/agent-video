@@ -470,6 +470,65 @@
     ]
    ],
    "date": "05/12"
+  },
+  {
+   "numero": 12,
+   "titre": "La Règle du Tchikibrrr 👹",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 12,
+   "resume": "Dans un village menacé par un géant de l'ombre, Inès connaît la règle d'or nocturne. Quand son ami Paul éternue sans prononcer la bonne formule, le monstre se vexerait presque à mort. Inès doit intervenir avec une offrande insolite pour apaiser la créature.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Éternuer exige le bon cri magique.",
+   "decor": {
+    "personnages": {
+     "Ines": {
+      "peau": "#f5d0a9",
+      "haut": "#ff4081",
+      "bas": "#3f51b5",
+      "cheveux": "#4a2c11",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 0.95,
+      "accessoires": []
+     },
+     "Paul": {
+      "peau": "#d2b48c",
+      "haut": "#4caf50",
+      "bas": "#212121",
+      "cheveux": "#e65100",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": []
+     }
+    },
+    "ton": "derision"
+   },
+   "sources": [
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "Il a refusé de rentrer chez lui… #roblox #shorts",
+     "https://www.youtube.com/watch?v=XLj2YPkB6Z8"
+    ],
+    [
+     "Le Dernier Jeu de l’École…  #roblox #shorts",
+     "https://www.youtube.com/watch?v=NwyDSF_hDJw"
+    ],
+    [
+     "CETTE JOUEUSE ROBLOX EST MORTE !! 💀 #roblox #horreur",
+     "https://www.youtube.com/watch?v=g092JgsMu0I"
+    ]
+   ],
+   "date": "06/12"
   }
  ]
 }
