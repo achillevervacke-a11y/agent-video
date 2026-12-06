@@ -10,6 +10,7 @@ MODELES_VOIX = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 COMMUNS = {"calme": "le héros réfléchit ou parle", "peur": "le héros effrayé ou stupéfait",
            "tel": "gros plan sur le téléphone qui affiche le message", "danger": "plan menaçant en lumière rouge"}
 UNIVERS = {
+ "monstre": {"genre": "histoire de monstre ou de légende, dans un monde de blocs", "plans": {}},
  "libre": {"genre": "récit à la première personne « Dans ma ville, ... » dans un monde de blocs coloré : une règle ou une habitude absurde, un héros à contre-courant, un effort, un retournement drôle", "plans": {}},
  "ville": {"genre": "histoire « Dans ma ville, il y a une règle étrange » : un jeune habitant affronte la règle et une créature, tension puis idée maligne", "plans": dict(COMMUNS,
     large="la rue du village en fête avec le héros et les habitants", pancarte="gros plan sur la stèle où la règle est gravée",
@@ -66,10 +67,10 @@ def appel(modeles, corps, complet=False, bloquant=True):
     if not bloquant: return None
     sys.exit("Aucun modèle n'a répondu. " + erreur)
 
-RECHERCHES = {"libre": "dans ma ville roblox histoire", "ville": "histoire roblox dans ma ville", "maison": "histoire effrayante animation", "ecole": "histoire école mystère animation",
+RECHERCHES = {"monstre": "légende monstre histoire qui fait peur", "libre": "dans ma ville roblox histoire", "ville": "histoire roblox dans ma ville", "maison": "histoire effrayante animation", "ecole": "histoire école mystère animation",
               "foret": "histoire camping forêt animation", "atelier": "machine géante animation drôle"}
 
-RECHERCHES_LARGES = {"libre": "roblox storytime français", "ville": "histoire roblox français", "maison": "histoire qui fait peur", "ecole": "histoire à l'école",
+RECHERCHES_LARGES = {"monstre": "histoire d'horreur roblox", "libre": "roblox storytime français", "ville": "histoire roblox français", "maison": "histoire qui fait peur", "ecole": "histoire à l'école",
                      "foret": "histoire en forêt", "atelier": "machine géante"}
 
 def veille_youtube(univers):
@@ -149,14 +150,16 @@ Réponds en JSON : {{"titre":"","mecanique":"la mécanique utilisée, 10 mots ma
             print("Histoire refusée :", e); prompt += f"\nCorrige : {e}"
     sys.exit("Impossible d'obtenir une histoire valide.")
 
-LIEUX = ["rue", "parc", "boutique", "chambre", "stade", "fete"]
+MOTEUR2 = ("libre", "monstre")
+MONSTRES = ["ombre", "loup", "dame", "geant", "fantome"]
+LIEUX = ["rue", "parc", "boutique", "chambre", "stade", "fete", "foret", "cimetiere", "couloir"]
 MOMENTS = ["jour", "matin", "soir", "nuit"]
 ACTIONS = ["immobile", "parle", "marche", "court", "saute", "danse", "dribble", "salue", "essouffle", "tremble", "assis", "tombe", "dort", "pompes"]
 HUMEURS = ["ok", "joie", "peur", "colere", "triste", "fatigue", "malin"]
 TENUS = ["rien", "ballon", "baguette", "cadeau", "gourde", "sac"]
-OBJETS = ["voiture", "velo", "lit", "sapin", "cadeaux", "banc", "bonhomme_neige", "podium", "enceinte", "table", "traineau", "ballon"]
+OBJETS = ["voiture", "velo", "lit", "sapin", "cadeaux", "banc", "bonhomme_neige", "podium", "enceinte", "table", "traineau", "ballon", "feux", "tombe", "croix", "lanterne", "charrette"] + MONSTRES
 PLANS_CAMERA = ["moyen", "gros", "large", "face", "suivi", "plongee", "contreplongee"]
-EFFETS = ["cri", "bulle", "croix", "coche", "boum", "vitesse", "bandes"]
+EFFETS = ["cri", "bulle", "croix", "coche", "boum", "vitesse", "bandes", "lueur", "flash"]
 ACCESSOIRES = ["lunettes", "lunettes_soleil", "barbe", "moustache", "bonnet", "casquette", "toque", "couronne", "chaine", "pere_noel"]
 FORMES = ["bloc", "boule", "cylindre", "cone", "pyramide"]
 
@@ -170,7 +173,7 @@ def couleur(v, defaut):
 
 def parmi(v, liste, defaut=None): return v if v in liste else (defaut or liste[0])
 
-def normaliser(h):
+def normaliser(h, univers=None):
     """Vérifie et nettoie une histoire « libre » : tout ce que le moteur ne connaît pas est remplacé."""
     for c in ("titre", "mecanique", "scenes", "resume", "question", "personnages"):
         if c not in h: raise ValueError("champ manquant : " + c)
@@ -211,14 +214,16 @@ def normaliser(h):
                        "acteurs": acteurs, "objets": objets, "effets": effets, "foule": int(nombre(s.get("foule"), 0, 12)),
                        "action_foule": parmi(s.get("action_foule"), ACTIONS), "camera": {"plan": parmi(cam.get("plan"), PLANS_CAMERA), "cible": cam.get("cible")}})
     mots = sum(len(s["texte"].split()) for s in scenes)
-    if not 165 <= mots <= 240: raise ValueError(f"{mots} mots, il en faut 180 à 210")
+    if not 150 <= mots <= 240: raise ValueError(f"{mots} mots, il en faut 180 à 210")
+    if univers == "monstre" and not any(o["type"] in MONSTRES for s in scenes for o in s["objets"]):
+        raise ValueError("il faut montrer le monstre (type de décor parmi " + ", ".join(MONSTRES) + ")")
     if len({s["lieu"] for s in scenes}) < 3: raise ValueError("utilise au moins 3 lieux différents")
     return dict(h, personnages=persos, inventions=inventions, scenes=scenes, regle=str(h.get("regle", "")))
 
-def ecrire_libre(mission, anciens, inspiration, deja, idee):
+def ecrire_libre(mission, anciens, inspiration, deja, idee, univers="libre", ton="derision"):
     lire = lambda f: open(f, encoding="utf-8").read() if os.path.exists(f) else ""
     prompt = f"""Tu es scénariste ET réalisateur d'une vidéo TikTok verticale en français, en 3D à blocs, de 60 à 70 secondes, sans gore.
-Genre : {UNIVERS["libre"]["genre"]}.
+Genre : {GENRE_TON[ton] if univers == "monstre" else UNIVERS["libre"]["genre"]}.
 Consignes du créateur :
 {lire("consignes.txt")}
 Références actuelles (facultatives : si une histoire déjà faite plus bas utilise le même thème, par exemple Noël, la course ou huss huss, choisis un TOUT AUTRE thème) :
@@ -240,22 +245,26 @@ action : {ACTIONS}
 humeur : {HUMEURS} ; objet tenu : {TENUS}
 objets du décor : {OBJETS} (champs type,x,z,face,taille,couleur,vers)
 inventions : tu peux CRÉER de nouveaux objets propres à ton histoire, chacun une liste de pièces ["forme",x,y,z,largeur,hauteur,profondeur,"#couleur"] avec forme dans {FORMES}, puis les placer dans "objets" par leur nom. Invente au moins un objet.
-camera : {{"plan": un de {PLANS_CAMERA}, "cible": nom d'un acteur}} ; ne répète pas le même plan deux scènes de suite.
+camera : {{"plan": un de {PLANS_CAMERA}, "cible": nom d'un acteur, ou "monstre" pour cadrer le monstre (indispensable pour ses apparitions)}} ; ne répète pas le même plan deux scènes de suite.
 effets : {{"type":"cri","texte":"HUSS !","n":3}} (onomatopée qui saute à l'écran), {{"type":"bulle","qui":"nom","texte":"..."}}, croix, coche (sur "qui"), {{"type":"boum","texte":"BOUM !"}}, vitesse, bandes (moment dramatique)
 foule : 0 à 12 figurants, action_foule : leur action
 personnages : {{"nom":{{"peau","haut","bas","cheveux","chapeau" (couleurs #rrggbb),"coiffure": court|long|houppe|boule|chignon|chauve,"taille": 0.75 à 1.2,"accessoires": parmi {ACCESSOIRES}}}}}
 
-Écris 14 à 18 scènes, 180 à 210 mots au total, au moins 3 lieux. La première phrase commence par « Dans ma ville, ».
+Écris 14 à 18 scènes, 180 à 210 mots au total, au moins 3 lieux. {'Montre le monstre avec un objet de décor de type ' + '/'.join(MONSTRES) + ' (couleur au choix pour loup et geant), pas avant la scène 6, et des scènes de nuit (moment nuit), plusieurs lieux sombres (foret, cimetiere, couloir, rue).' if univers == "monstre" else 'La première phrase commence par « Dans ma ville, ».'}
 Réponds en JSON : {{"titre":"","mecanique":"10 mots maximum","question":"question OUI/NON de moins de 45 caractères","resume":"3 phrases avec le nom du héros","personnages":{{}},"inventions":{{}},"scenes":[{{"texte":"","lieu":"","moment":"","neige":false,"acteurs":[],"objets":[],"camera":{{}},"effets":[],"foule":0,"action_foule":"immobile"}}]}}"""
     for _ in range(5):
         p = appel(MODELES_TEXTE, {"contents": [{"parts": [{"text": prompt}]}],
                                   "generationConfig": {"responseMimeType": "application/json", "temperature": 1.1}})
-        try: return normaliser(json.loads("".join(x.get("text", "") for x in p)))
+        try: return normaliser(json.loads("".join(x.get("text", "") for x in p)), univers)
         except Exception as e:
             print("Histoire refusée :", e); prompt += f"\nCorrige : {e}"
     sys.exit("Impossible d'obtenir une histoire valide.")
 
-def bruitages(mix, scenes):
+GENRE_TON = {
+ "serieux": "histoire d'horreur SÉRIEUSE (sans gore ni mort montrée), fondée sur UNE légende de legendes.txt présentée comme « on raconte que ». Ambiance lente et glaçante : un début normal, des détails qui clochent, le monstre qui se rapproche, une apparition, une chute inquiétante. Aucune blague, aucun mème. Phrases courtes à la première personne ou « on raconte ».",
+ "derision": "histoire de monstre TOURNÉE EN DÉRISION : même base de légende (legendes.txt) ou monstre inventé absurde, mais le monstre est ridicule ou vexé, les habitants réagissent n'importe comment. Les personnages peuvent lancer des onomatopées de mèmes (« tchiki brrr », « huss huss », « brr brr patapim » comme simples cris, jamais comme noms de personnages). N'utilise ni ne dessine aucun personnage de mème existant ; le monstre est ORIGINAL. Petit suspense au début, chute drôle."}
+
+def bruitages(mix, scenes, serieux=False):
     """Petite rythmique et bruitages synthétisés (aucun fichier externe)."""
     rng = np.random.default_rng(1)
     def pose(t, x):
@@ -264,7 +273,12 @@ def bruitages(mix, scenes):
     temps = lambda d: np.arange(int(R * d)) / R
     x = temps(.16); grosse = 2300 * np.exp(-x * 28) * np.sin(2 * np.pi * (95 * x - 180 * x * x))
     x = temps(.04); charley = 420 * np.exp(-x * 120) * np.diff(rng.standard_normal(len(x) + 1))
-    for k in range(int(len(mix) / R / .27)):
+    if serieux:
+        tt = np.arange(len(mix)) / R; mix += 420 * np.sin(2 * np.pi * 49 * tt) + 300 * np.sin(2 * np.pi * 52.1 * tt) * (.6 + .4 * np.sin(tt * .7))
+        x = temps(.22); coeur = 5200 * np.exp(-x * 20) * np.sin(2 * np.pi * 52 * x)
+        for k in range(int(len(mix) / R / 1.05)): pose(k * 1.05, coeur); pose(k * 1.05 + .27, coeur * .6)
+    else:
+      for k in range(int(len(mix) / R / .27)):
         if k % 2 == 0: pose(k * .27, grosse)
         else: pose(k * .27, charley)
     debut = 0
@@ -342,7 +356,7 @@ def decouper(son, textes):
     return [son[a:b] for a, b in zip(coupes, coupes[1:])]
 
 def rendre(h, etiquette, vote, d):
-    libre = h["univers"] == "libre"
+    libre = h["univers"] in MOTEUR2
     fin = dict(h["scenes"][-1], texte="", effets=[], vote=True) if libre else {"plan": "vote", "texte": ""}
     liste = h["scenes"] + ([fin] if vote else [])
     est_vote = lambda s: s.get("vote") or s.get("plan") == "vote"
@@ -356,7 +370,7 @@ def rendre(h, etiquette, vote, d):
     total = sum(s["duree"] for s in scenes)
     if total < 61: scenes[-1]["duree"] += 61 - total; total = 61
     mix = np.zeros(int(total * R) + R); t = np.arange(len(mix)) / R
-    if libre: bruitages(mix, scenes)
+    if libre: bruitages(mix, scenes, h.get("ton") == "serieux")
     else: mix += 500 * np.sin(2 * np.pi * 55 * t) + 350 * np.sin(2 * np.pi * 58.3 * t)
     debut = 0
     for s, v in zip(scenes, pistes):
@@ -429,7 +443,7 @@ def main():
         d = e.get("decor") or decor()
     else:
         serie, episode = numero, 1; vote = "serie" in choix
-        univers = env("UNIVERS") if env("UNIVERS") in UNIVERS else "libre"
+        univers = env("UNIVERS") if env("UNIVERS") in UNIVERS else ("libre" if journal and journal[-1]["univers"] == "monstre" else "monstre")
         etiquette = "Épisode 1" if vote else "Histoire complète"
         mission = (f"nouvelle histoire, héros : {random.choice(HEROS)}. "
                    + ("La toute première phrase commence par « Dans ma ville, ». " if univers == "ville" else "")
@@ -441,6 +455,7 @@ def main():
     if pret:
         serie, episode, univers, vote, etiquette = numero, 1, "libre", False, "Histoire complète"
         d = decor()
+    ton = env("TON") if env("TON") in ("serieux", "derision") else ((d or {}).get("ton") if choix.startswith("continuer") and (d or {}).get("ton") else random.choice(["serieux", "derision"]))
     deja = [x["titre"] + " : " + x["resume"][:200] for x in journal[-15:]]
     sources = []
     if pret:
@@ -455,13 +470,13 @@ def main():
         inspiration = ""
         if not choix.startswith("continuer"):
             inspiration, sources = veille(univers, [x["mecanique"] for x in journal[-10:] if x.get("mecanique")], idee)
-        if univers == "libre":
+        if univers in MOTEUR2:
             anciens = (d or {}).get("personnages") if choix.startswith("continuer") else None
-            h = ecrire_libre(mission, anciens, inspiration, deja, idee)
+            h = ecrire_libre(mission, anciens, inspiration, deja, idee, univers, ton)
         else:
             h = ecrire(mission, univers, d, inspiration, deja, idee)
-    h["univers"] = univers
-    if univers == "libre": d = {"personnages": h["personnages"]}
+    h["univers"] = univers; h["ton"] = "derision" if pret else ton
+    if univers in MOTEUR2: d = {"personnages": h["personnages"], "ton": ton}
     duree = rendre(h, etiquette, vote, d)
     note = f"Histoire n° {numero} : {h['titre']} ({etiquette}, univers {univers})\n"
     if not choix.startswith("continuer") and not pret:

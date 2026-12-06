@@ -1,0 +1,505 @@
+{
+ "titre": "La dame du cimetière",
+ "mecanique": "légende de la Dame blanche",
+ "regle": "Ne jamais rentrer seul après minuit",
+ "question": "Est-ce que je me retourne ?",
+ "resume": "Théo rate son bus et rentre à pied, suivi par des feux follets puis par la Dame blanche, qui l'accompagne jusque chez lui et lui murmure de ne pas se retourner.",
+ "personnages": {
+  "moi": {
+   "haut": "#d9d4cc",
+   "bas": "#2f3b5c",
+   "cheveux": "#2a1c18",
+   "coiffure": "houppe",
+   "accessoires": []
+  },
+  "papi": {
+   "haut": "#8a6a50",
+   "bas": "#4a4a52",
+   "cheveux": "#e8e8ee",
+   "coiffure": "chauve",
+   "accessoires": [
+    "moustache",
+    "lunettes"
+   ]
+  }
+ },
+ "inventions": {},
+ "scenes": [
+  {
+   "texte": "On raconte qu'au village, une femme en blanc attend au bord de la route.",
+   "lieu": "rue",
+   "moment": "soir",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -0.8,
+     "z": 0,
+     "action": "marche",
+     "humeur": "ok",
+     "vers": [
+      -0.8,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "plan": "large",
+    "cible": "moi"
+   },
+   "effets": [],
+   "objets": []
+  },
+  {
+   "texte": "Mon grand-père disait : jamais de route seul après minuit.",
+   "lieu": "chambre",
+   "moment": "soir",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "papi",
+     "x": 0.3,
+     "z": -0.5,
+     "action": "parle",
+     "humeur": "triste",
+     "face": -15
+    },
+    {
+     "qui": "moi",
+     "x": -1.4,
+     "z": -0.8,
+     "action": "immobile",
+     "humeur": "ok",
+     "face": 40
+    }
+   ],
+   "camera": {
+    "plan": "moyen",
+    "cible": "papi"
+   },
+   "effets": [],
+   "objets": []
+  },
+  {
+   "texte": "Évidemment, ce soir-là, j'ai raté le dernier bus.",
+   "lieu": "rue",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -0.6,
+     "z": -0.5,
+     "action": "immobile",
+     "humeur": "fatigue",
+     "face": 10
+    }
+   ],
+   "camera": {
+    "plan": "gros",
+    "cible": "moi"
+   },
+   "effets": [
+    {
+     "type": "bulle",
+     "qui": "moi",
+     "texte": "Super..."
+    }
+   ],
+   "objets": []
+  },
+  {
+   "texte": "Je rentrais à pied. Dans le noir total.",
+   "lieu": "foret",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": 0,
+     "z": -1,
+     "action": "marche",
+     "humeur": "peur",
+     "vers": [
+      0,
+      1.6
+     ]
+    }
+   ],
+   "camera": {
+    "plan": "suivi",
+    "cible": "moi"
+   },
+   "effets": [
+    {
+     "type": "bandes"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "texte": "Un feu follet dansait entre les arbres. Puis deux. Puis cinq.",
+   "lieu": "foret",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -1.4,
+     "z": 0,
+     "action": "immobile",
+     "humeur": "peur",
+     "face": 45
+    }
+   ],
+   "camera": {
+    "plan": "moyen",
+    "cible": "moi"
+   },
+   "effets": [],
+   "objets": [
+    {
+     "type": "feux",
+     "x": 1.8,
+     "z": -3
+    }
+   ]
+  },
+  {
+   "texte": "Je me suis mis à courir. Les lumières me suivaient.",
+   "lieu": "foret",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": 0,
+     "z": -3.5,
+     "action": "court",
+     "humeur": "peur",
+     "vers": [
+      0,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "plan": "face",
+    "cible": "moi"
+   },
+   "effets": [
+    {
+     "type": "vitesse"
+    }
+   ],
+   "objets": [
+    {
+     "type": "feux",
+     "x": 0.5,
+     "z": -6,
+     "vers": [
+      0.5,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Je me suis réfugié au cimetière. Mauvaise idée.",
+   "lieu": "cimetiere",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -0.5,
+     "z": -1,
+     "action": "tremble",
+     "humeur": "peur",
+     "face": 20
+    }
+   ],
+   "camera": {
+    "plan": "plongee",
+    "cible": "moi"
+   },
+   "effets": [
+    {
+     "type": "flash"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "texte": "Là, j'ai entendu un pleur. Au loin. Très doux.",
+   "lieu": "cimetiere",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -1.2,
+     "z": 0.2,
+     "action": "immobile",
+     "humeur": "peur",
+     "face": -50
+    }
+   ],
+   "camera": {
+    "plan": "gros",
+    "cible": "monstre"
+   },
+   "effets": [
+    {
+     "type": "lueur"
+    }
+   ],
+   "objets": [
+    {
+     "type": "dame",
+     "x": 0.8,
+     "z": -6
+    }
+   ]
+  },
+  {
+   "texte": "Elle est apparue entre les tombes. Pâle comme la lune.",
+   "lieu": "cimetiere",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -1.7,
+     "z": 0.7,
+     "action": "tremble",
+     "humeur": "peur",
+     "face": -40
+    }
+   ],
+   "camera": {
+    "plan": "large",
+    "cible": "monstre"
+   },
+   "effets": [
+    {
+     "type": "lueur"
+    },
+    {
+     "type": "flash"
+    }
+   ],
+   "objets": [
+    {
+     "type": "dame",
+     "x": 1.2,
+     "z": -5.5,
+     "vers": [
+      1.2,
+      -4.2
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Elle a levé la main et m'a demandé : tu peux me ramener ?",
+   "lieu": "cimetiere",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -0.8,
+     "z": 0.3,
+     "action": "tremble",
+     "humeur": "peur",
+     "face": -30
+    }
+   ],
+   "camera": {
+    "plan": "moyen",
+    "cible": "monstre"
+   },
+   "effets": [
+    {
+     "type": "bulle",
+     "qui": "moi",
+     "texte": "Non non non"
+    },
+    {
+     "type": "boum",
+     "texte": "Chhh..."
+    }
+   ],
+   "objets": [
+    {
+     "type": "dame",
+     "x": 0.9,
+     "z": -1.9,
+     "face": 15
+    }
+   ]
+  },
+  {
+   "texte": "Je n'ai pas répondu. J'ai fui vers le village.",
+   "lieu": "rue",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": 0.4,
+     "z": -4,
+     "action": "court",
+     "humeur": "peur",
+     "vers": [
+      0.4,
+      1.5
+     ]
+    }
+   ],
+   "camera": {
+    "plan": "suivi",
+    "cible": "moi"
+   },
+   "effets": [
+    {
+     "type": "vitesse"
+    }
+   ],
+   "objets": []
+  },
+  {
+   "texte": "Devant ma porte, j'ai cru être sauvé.",
+   "lieu": "couloir",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": 0,
+     "z": -1.5,
+     "action": "essouffle",
+     "humeur": "fatigue",
+     "vers": [
+      0,
+      0.2
+     ]
+    }
+   ],
+   "camera": {
+    "plan": "face",
+    "cible": "moi"
+   },
+   "effets": [],
+   "objets": []
+  },
+  {
+   "texte": "Mais dans le couloir, la lumière a clignoté.",
+   "lieu": "couloir",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -0.6,
+     "z": -0.4,
+     "action": "tremble",
+     "humeur": "peur",
+     "face": -35
+    }
+   ],
+   "camera": {
+    "plan": "gros",
+    "cible": "monstre"
+   },
+   "effets": [
+    {
+     "type": "lueur"
+    }
+   ],
+   "objets": [
+    {
+     "type": "dame",
+     "x": 1.4,
+     "z": -7
+    }
+   ]
+  },
+  {
+   "texte": "Elle était devant moi. Elle souriait.",
+   "lieu": "couloir",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": -0.4,
+     "z": 0.6,
+     "action": "tremble",
+     "humeur": "peur",
+     "face": -20
+    }
+   ],
+   "camera": {
+    "plan": "contreplongee",
+    "cible": "monstre"
+   },
+   "effets": [
+    {
+     "type": "bulle",
+     "qui": "moi",
+     "texte": "Pitié"
+    },
+    {
+     "type": "lueur"
+    }
+   ],
+   "objets": [
+    {
+     "type": "dame",
+     "x": 0.4,
+     "z": -1.4,
+     "face": 0
+    }
+   ]
+  },
+  {
+   "texte": "Elle a chuchoté : ne te retourne pas.",
+   "lieu": "couloir",
+   "moment": "nuit",
+   "neige": false,
+   "acteurs": [
+    {
+     "qui": "moi",
+     "x": 0,
+     "z": 0.5,
+     "action": "immobile",
+     "humeur": "peur",
+     "face": 180
+    }
+   ],
+   "camera": {
+    "plan": "gros",
+    "cible": "monstre"
+   },
+   "effets": [
+    {
+     "type": "boum",
+     "texte": "Ne te retourne pas"
+    },
+    {
+     "type": "flash"
+    }
+   ],
+   "objets": [
+    {
+     "type": "dame",
+     "x": 0,
+     "z": -0.7,
+     "face": 0
+    }
+   ]
+  }
+ ]
+}
