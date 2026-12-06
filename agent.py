@@ -250,7 +250,7 @@ effets : {{"type":"cri","texte":"HUSS !","n":3}} (onomatopée qui saute à l'éc
 foule : 0 à 12 figurants, action_foule : leur action
 personnages : {{"nom":{{"peau","haut","bas","cheveux","chapeau" (couleurs #rrggbb),"coiffure": court|long|houppe|boule|chignon|chauve,"taille": 0.75 à 1.2,"accessoires": parmi {ACCESSOIRES}}}}}
 
-RYTHME : vidéo TikTok qui accroche. Écris 18 à 24 scènes COURTES (une phrase de 6 à 12 mots), 190 à 220 mots au total, au moins 3 lieux. La toute première scène montre déjà l'image la plus choquante ou la plus drôle de l'histoire, pas une introduction calme. Chaque scène change d'angle ; pour les scènes importantes ajoute "camera2" (même format que camera) : un deuxième plan qui coupe au milieu de la scène.
+RYTHME : vidéo TikTok qui accroche, faite pour être regardée jusqu'au bout et revue en boucle : la dernière phrase relance ou répond à la première. Sans aucune introduction ni remerciement. Écris 18 à 24 scènes COURTES (une phrase de 6 à 12 mots), 190 à 220 mots au total, au moins 3 lieux. La toute première scène montre déjà l'image la plus choquante ou la plus drôle de l'histoire, pas une introduction calme. Chaque scène change d'angle ; pour les scènes importantes ajoute "camera2" (même format que camera) : un deuxième plan qui coupe au milieu de la scène.
 JEU D'ACTEUR : fais VRAIMENT jouer les personnages : le personnage qui dit la phrase a l'action "parle" (sa bouche bouge), les réactions sont visibles (humeur surpris, rire, pleure, crie ; actions choc, crie, rire, pleure, pointe, recule), et dès que le thème s'y prête mets des danses de mèmes (twerk, floss, dab, danse, robot, claque) avec foule et action_foule. Les danses sont EXAGÉRÉES : le danseur et la foule APPARAISSENT D'UN COUP en grand (la scène de danse commence directement sur le twerk/floss/dab, avec effet boum ou flash et plan zoom ou orbite). Utilise l'humeur et l'action qui correspondent exactement à la phrase.
 "accroche" : 4 à 8 mots chocs affichés en haut au début (ex. « Ne réponds JAMAIS à cette voix »). {'Montre le monstre avec un objet de décor de type ' + '/'.join(MONSTRES) + ' (couleur au choix pour loup et geant), pas avant la scène 6, et des scènes de nuit (moment nuit), plusieurs lieux sombres (foret, cimetiere, couloir, rue).' if univers == "monstre" else 'La première phrase commence par « Dans ma ville, ».'}
 Réponds en JSON : {{"titre":"","mecanique":"10 mots maximum","question":"question OUI/NON de moins de 45 caractères","resume":"3 phrases avec le nom du héros","personnages":{{}},"inventions":{{}},"scenes":[{{"texte":"","lieu":"","moment":"","neige":false,"acteurs":[],"objets":[],"camera":{{}},"camera2":{{}},"effets":[],"foule":0,"action_foule":"immobile"}}]}}"""
@@ -279,12 +279,23 @@ def bruitages(mix, scenes, serieux=False):
         tt = np.arange(len(mix)) / R; mix += 420 * np.sin(2 * np.pi * 49 * tt) + 300 * np.sin(2 * np.pi * 52.1 * tt) * (.6 + .4 * np.sin(tt * .7))
         x = temps(.22); coeur = 5200 * np.exp(-x * 20) * np.sin(2 * np.pi * 52 * x)
         for k in range(int(len(mix) / R / 1.05)): pose(k * 1.05, coeur); pose(k * 1.05 + .27, coeur * .6)
+        boite = [0, 3, 7, 3, 10, 7, 3, 0]
+        for k in range(int(len(mix) / R / 1.4)):
+            x = temps(.9); f = 523 * 2 ** (boite[k % 8] / 12)
+            pose(k * 1.4 + .5, 800 * np.exp(-x * 4.5) * (np.sin(2 * np.pi * f * x) + .3 * np.sin(6 * np.pi * f * x)))
     else:
       for k in range(int(len(mix) / R / .27)):
         if k % 2 == 0: pose(k * .27, grosse)
         else: pose(k * .27, charley)
+      gamme = [0, 4, 7, 12, 7, 4, 9, 7]
+      for k in range(int(len(mix) / R / .27)):
+          x = temps(.24); f = 262 * 2 ** (gamme[k // 2 % 8] / 12 + (k // 16 % 2) * .0)
+          pose(k * .27, 1500 * np.exp(-x * 11) * (np.sin(2 * np.pi * f * x) + .4 * np.sin(4 * np.pi * f * x)))
     debut = 0
     for s in scenes:
+        if debut > 0:
+            x = temps(.25); b = np.convolve(rng.standard_normal(len(x)), np.ones(10) / 10, "same")
+            pose(debut - .05, 4200 * np.sin(np.pi * x / .25) ** 2 * b)
         for e in s.get("effets", []):
             if e["type"] == "cri":
                 for j in range(e.get("n", 2)):
@@ -484,6 +495,9 @@ def main():
     if not choix.startswith("continuer") and not pret:
         note += ("\nInspiration trouvée sur le web :\n" + "\n".join(f"- {t} : {u}" for t, u in sources) + "\n") if sources else "\nVeille web indisponible cette fois : histoire inventée sans recherche.\n"
     note += f"\nPour la continuer : « continuer une histoire », numéro {numero}.\n"
+    tags = "#roblox #storytime #pourtoi #fyp #foryou #viral " + ("#horreur #legende #peur" if univers == "monstre" and ton == "serieux" else "#humour #mdr #brainrot" if univers == "monstre" else "#histoire #drole")
+    note += f"\nTexte à coller dans TikTok :\n{h.get('accroche') or h['titre']} {'Partie 2 ? Vote en commentaire' if vote else ''}\n{tags}\n"
+    note += "Astuce : ajoute dans TikTok un son tendance à très faible volume pour aider l'algorithme.\n"
     with open("sortie/legende.txt", "a", encoding="utf-8") as f: f.write("\n" + note)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(note.replace("\n", "\n\n"))
