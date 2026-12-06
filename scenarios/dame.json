@@ -109,7 +109,7 @@
    "objets": []
   },
   {
-   "texte": "Je rentrais à pied. Dans le noir total.",
+   "texte": "Je rentrais à pied, seul, dans le noir total, sans lampe ni téléphone.",
    "lieu": "foret",
    "moment": "nuit",
    "neige": false,
@@ -231,7 +231,7 @@
    "objets": []
   },
   {
-   "texte": "Là, j'ai entendu un pleur. Au loin. Très doux.",
+   "texte": "Là, j'ai entendu un pleur. Au loin. Très doux. Il venait de derrière les tombes.",
    "lieu": "cimetiere",
    "moment": "nuit",
    "neige": false,
@@ -341,7 +341,7 @@
    ]
   },
   {
-   "texte": "Je n'ai pas répondu. J'ai fui vers le village.",
+   "texte": "Je n'ai pas répondu. J'ai fui vers le village sans jamais me retourner.",
    "lieu": "rue",
    "moment": "nuit",
    "neige": false,
@@ -370,7 +370,7 @@
    "objets": []
   },
   {
-   "texte": "Devant ma porte, j'ai cru être sauvé.",
+   "texte": "Devant ma porte, j'ai cru être sauvé. J'ai refermé derrière moi.",
    "lieu": "couloir",
    "moment": "nuit",
    "neige": false,
