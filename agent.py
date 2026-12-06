@@ -138,7 +138,7 @@ Histoires déjà faites, à ne pas répéter :
 {chr(10).join('- ' + x for x in deja) or '- aucune'}
 Plans disponibles (n'en invente aucun, et ne raconte que ce que ces plans peuvent montrer) :
 {json.dumps(plans, ensure_ascii=False, indent=1)}
-Réponds en JSON : {{"titre":"","mecanique":"la mécanique utilisée, 10 mots maximum","regle":"moins de 40 caractères","heure":"22:03","expediteur":"","message":"6 mots maximum",
+Réponds en JSON : {{"titre":"","accroche":"","mecanique":"la mécanique utilisée, 10 mots maximum","regle":"moins de 40 caractères","heure":"22:03","expediteur":"","message":"6 mots maximum",
 "scenes":[{{"plan":"","texte":""}}],"question":"question OUI/NON de moins de 45 caractères","resume":"résumé en 3 phrases de toute l'histoire jusqu'ici, avec le nom du héros"}}
 12 à 15 scènes, 200 à 230 mots au total. Compte les mots avant de répondre."""
     for _ in range(5):
@@ -154,11 +154,11 @@ MOTEUR2 = ("libre", "monstre")
 MONSTRES = ["ombre", "loup", "dame", "geant", "fantome"]
 LIEUX = ["rue", "parc", "boutique", "chambre", "stade", "fete", "foret", "cimetiere", "couloir"]
 MOMENTS = ["jour", "matin", "soir", "nuit"]
-ACTIONS = ["immobile", "parle", "marche", "court", "saute", "danse", "dribble", "salue", "essouffle", "tremble", "assis", "tombe", "dort", "pompes"]
-HUMEURS = ["ok", "joie", "peur", "colere", "triste", "fatigue", "malin"]
+ACTIONS = ["immobile", "parle", "marche", "recule", "court", "saute", "danse", "twerk", "floss", "dab", "robot", "claque", "rire", "pleure", "pointe", "choc", "crie", "dribble", "salue", "essouffle", "tremble", "assis", "tombe", "dort", "pompes"]
+HUMEURS = ["ok", "joie", "peur", "colere", "triste", "fatigue", "malin", "surpris", "rire", "pleure", "crie"]
 TENUS = ["rien", "ballon", "baguette", "cadeau", "gourde", "sac"]
 OBJETS = ["voiture", "velo", "lit", "sapin", "cadeaux", "banc", "bonhomme_neige", "podium", "enceinte", "table", "traineau", "ballon", "feux", "tombe", "croix", "lanterne", "charrette"] + MONSTRES
-PLANS_CAMERA = ["moyen", "gros", "large", "face", "suivi", "plongee", "contreplongee"]
+PLANS_CAMERA = ["moyen", "gros", "large", "face", "suivi", "plongee", "contreplongee", "orbite", "zoom"]
 EFFETS = ["cri", "bulle", "croix", "coche", "boum", "vitesse", "bandes", "lueur", "flash"]
 ACCESSOIRES = ["lunettes", "lunettes_soleil", "barbe", "moustache", "bonnet", "casquette", "toque", "couronne", "chaine", "pere_noel"]
 FORMES = ["bloc", "boule", "cylindre", "cone", "pyramide"]
@@ -187,7 +187,7 @@ def normaliser(h, univers=None):
     for nom, pieces in list((h.get("inventions") or {}).items())[:6]:
         bonnes = [[parmi(x[0], FORMES)] + [nombre(v, -6, 6) for v in x[1:7]] + [couleur(x[7], "#cccccc")] for x in pieces[:40] if isinstance(x, list) and len(x) == 8]
         if bonnes: inventions[nom] = bonnes
-    if not 12 <= len(h["scenes"]) <= 20: raise ValueError("il faut 14 à 18 scènes")
+    if not 12 <= len(h["scenes"]) <= 28: raise ValueError("il faut 18 à 24 scènes")
     scenes = []
     for s in h["scenes"]:
         if not str(s.get("texte", "")).strip(): raise ValueError("scène sans texte")
@@ -207,18 +207,18 @@ def normaliser(h, univers=None):
                  "face": nombre(o.get("face"), -360, 360), "taille": nombre(o.get("taille", 1), .3, 3, 1), "couleur": couleur(o.get("couleur"), "#e8415a")}
             if isinstance(o.get("vers"), list) and len(o["vers"]) == 2: n["vers"] = [nombre(o["vers"][0], -8, 8), nombre(o["vers"][1], -12, 3)]
             objets.append(n)
-        cam = s.get("camera") or {}
+        cam = s.get("camera") or {}; cam2 = s.get("camera2") or None
         effets = [{"type": e["type"], "texte": str(e.get("texte", ""))[:22], "n": int(nombre(e.get("n", 2), 1, 4, 2)), "qui": e.get("qui")}
                   for e in s.get("effets", [])[:3] if e.get("type") in EFFETS and (e["type"] not in ("cri", "bulle") or e.get("texte"))]
         scenes.append({"texte": str(s["texte"]).strip(), "lieu": parmi(s.get("lieu"), LIEUX), "moment": parmi(s.get("moment"), MOMENTS), "neige": bool(s.get("neige")),
                        "acteurs": acteurs, "objets": objets, "effets": effets, "foule": int(nombre(s.get("foule"), 0, 12)),
-                       "action_foule": parmi(s.get("action_foule"), ACTIONS), "camera": {"plan": parmi(cam.get("plan"), PLANS_CAMERA), "cible": cam.get("cible")}})
+                       "action_foule": parmi(s.get("action_foule"), ACTIONS), "camera": {"plan": parmi(cam.get("plan"), PLANS_CAMERA), "cible": cam.get("cible")}, **({"camera2": {"plan": parmi(cam2.get("plan"), PLANS_CAMERA), "cible": cam2.get("cible")}} if cam2 else {})})
     mots = sum(len(s["texte"].split()) for s in scenes)
-    if not 150 <= mots <= 240: raise ValueError(f"{mots} mots, il en faut 180 à 210")
+    if not 150 <= mots <= 250: raise ValueError(f"{mots} mots, il en faut 190 à 220")
     if univers == "monstre" and not any(o["type"] in MONSTRES for s in scenes for o in s["objets"]):
         raise ValueError("il faut montrer le monstre (type de décor parmi " + ", ".join(MONSTRES) + ")")
     if len({s["lieu"] for s in scenes}) < 3: raise ValueError("utilise au moins 3 lieux différents")
-    return dict(h, personnages=persos, inventions=inventions, scenes=scenes, regle=str(h.get("regle", "")))
+    return dict(h, accroche=str(h.get("accroche", ""))[:60], personnages=persos, inventions=inventions, scenes=scenes, regle=str(h.get("regle", "")))
 
 def ecrire_libre(mission, anciens, inspiration, deja, idee, univers="libre", ton="derision"):
     lire = lambda f: open(f, encoding="utf-8").read() if os.path.exists(f) else ""
@@ -250,8 +250,10 @@ effets : {{"type":"cri","texte":"HUSS !","n":3}} (onomatopée qui saute à l'éc
 foule : 0 à 12 figurants, action_foule : leur action
 personnages : {{"nom":{{"peau","haut","bas","cheveux","chapeau" (couleurs #rrggbb),"coiffure": court|long|houppe|boule|chignon|chauve,"taille": 0.75 à 1.2,"accessoires": parmi {ACCESSOIRES}}}}}
 
-Écris 14 à 18 scènes, 180 à 210 mots au total, au moins 3 lieux. {'Montre le monstre avec un objet de décor de type ' + '/'.join(MONSTRES) + ' (couleur au choix pour loup et geant), pas avant la scène 6, et des scènes de nuit (moment nuit), plusieurs lieux sombres (foret, cimetiere, couloir, rue).' if univers == "monstre" else 'La première phrase commence par « Dans ma ville, ».'}
-Réponds en JSON : {{"titre":"","mecanique":"10 mots maximum","question":"question OUI/NON de moins de 45 caractères","resume":"3 phrases avec le nom du héros","personnages":{{}},"inventions":{{}},"scenes":[{{"texte":"","lieu":"","moment":"","neige":false,"acteurs":[],"objets":[],"camera":{{}},"effets":[],"foule":0,"action_foule":"immobile"}}]}}"""
+RYTHME : vidéo TikTok qui accroche. Écris 18 à 24 scènes COURTES (une phrase de 6 à 12 mots), 190 à 220 mots au total, au moins 3 lieux. La toute première scène montre déjà l'image la plus choquante ou la plus drôle de l'histoire, pas une introduction calme. Chaque scène change d'angle ; pour les scènes importantes ajoute "camera2" (même format que camera) : un deuxième plan qui coupe au milieu de la scène.
+JEU D'ACTEUR : fais VRAIMENT jouer les personnages : le personnage qui dit la phrase a l'action "parle" (sa bouche bouge), les réactions sont visibles (humeur surpris, rire, pleure, crie ; actions choc, crie, rire, pleure, pointe, recule), et dès que le thème s'y prête mets des danses de mèmes (twerk, floss, dab, danse, robot, claque) avec foule et action_foule. Utilise l'humeur et l'action qui correspondent exactement à la phrase.
+"accroche" : 4 à 8 mots chocs affichés en haut au début (ex. « Ne réponds JAMAIS à cette voix »). {'Montre le monstre avec un objet de décor de type ' + '/'.join(MONSTRES) + ' (couleur au choix pour loup et geant), pas avant la scène 6, et des scènes de nuit (moment nuit), plusieurs lieux sombres (foret, cimetiere, couloir, rue).' if univers == "monstre" else 'La première phrase commence par « Dans ma ville, ».'}
+Réponds en JSON : {{"titre":"","mecanique":"10 mots maximum","question":"question OUI/NON de moins de 45 caractères","resume":"3 phrases avec le nom du héros","personnages":{{}},"inventions":{{}},"scenes":[{{"texte":"","lieu":"","moment":"","neige":false,"acteurs":[],"objets":[],"camera":{{}},"camera2":{{}},"effets":[],"foule":0,"action_foule":"immobile"}}]}}"""
     for _ in range(5):
         p = appel(MODELES_TEXTE, {"contents": [{"parts": [{"text": prompt}]}],
                                   "generationConfig": {"responseMimeType": "application/json", "temperature": 1.1}})

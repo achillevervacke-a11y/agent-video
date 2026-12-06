@@ -118,7 +118,7 @@
      "qui": "moi",
      "x": 0,
      "z": -1,
-     "action": "marche",
+     "action": "court",
      "humeur": "peur",
      "vers": [
       0,
@@ -299,7 +299,11 @@
       -4.2
      ]
     }
-   ]
+   ],
+   "camera2": {
+    "plan": "zoom",
+    "cible": "monstre"
+   }
   },
   {
    "texte": "Elle a levé la main et m'a demandé : tu peux me ramener ?",
@@ -350,7 +354,7 @@
      "qui": "moi",
      "x": 0.4,
      "z": -4,
-     "action": "court",
+     "action": "recule",
      "humeur": "peur",
      "vers": [
       0.4,
@@ -462,7 +466,11 @@
      "z": -1.4,
      "face": 0
     }
-   ]
+   ],
+   "camera2": {
+    "plan": "zoom",
+    "cible": "monstre"
+   }
   },
   {
    "texte": "Elle a chuchoté : ne te retourne pas.",
@@ -499,7 +507,12 @@
      "z": -0.7,
      "face": 0
     }
-   ]
+   ],
+   "camera2": {
+    "plan": "zoom",
+    "cible": "monstre"
+   }
   }
- ]
+ ],
+ "accroche": "Ne te retourne JAMAIS dans ce couloir"
 }

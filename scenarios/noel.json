@@ -82,7 +82,7 @@
      "qui": "noel",
      "x": 1.3,
      "z": -5,
-     "action": "salue",
+     "action": "parle",
      "humeur": "joie",
      "face": 0
     }
@@ -134,7 +134,11 @@
      "type": "croix",
      "qui": "voisin"
     }
-   ]
+   ],
+   "camera2": {
+    "plan": "zoom",
+    "cible": "noel"
+   }
   },
   {
    "texte": "Alors toute la ville s'entraîne. Huss, huss, huss.",
@@ -260,8 +264,8 @@
      "qui": "voisin",
      "x": -0.2,
      "z": 0.3,
-     "action": "parle",
-     "humeur": "joie",
+     "action": "rire",
+     "humeur": "rire",
      "face": 40,
      "objet": "cadeau"
     },
@@ -385,7 +389,11 @@
      "type": "boum",
      "texte": "BOUM !"
     }
-   ]
+   ],
+   "camera2": {
+    "plan": "gros",
+    "cible": "moi"
+   }
   },
   {
    "texte": "Mais le vingtième jour, je doublais les voitures sur la grande route.",
@@ -524,7 +532,11 @@
     {
      "type": "vitesse"
     }
-   ]
+   ],
+   "camera2": {
+    "plan": "orbite",
+    "cible": "noel"
+   }
   },
   {
    "texte": "Au bout de la rue, il s'est arrêté. Point de côté.",
@@ -601,7 +613,11 @@
      "x": 2.3,
      "z": -1.8
     }
-   ]
+   ],
+   "camera2": {
+    "plan": "zoom",
+    "cible": "moi"
+   }
   },
   {
    "texte": "Ma sœur a eu son vélo. Et moi, un nouveau travail.",
@@ -662,22 +678,22 @@
      "qui": "moinoel",
      "x": 0,
      "z": -0.8,
-     "action": "danse",
-     "humeur": "joie"
+     "action": "twerk",
+     "humeur": "malin"
     },
     {
      "qui": "soeur",
      "x": -1.9,
      "z": -1.6,
-     "action": "danse",
+     "action": "floss",
      "humeur": "joie"
     },
     {
      "qui": "voisin",
      "x": 1.9,
      "z": -1.8,
-     "action": "saute",
-     "humeur": "joie"
+     "action": "dab",
+     "humeur": "malin"
     }
    ],
    "camera": {
@@ -692,7 +708,12 @@
     }
    ],
    "foule": 10,
-   "action_foule": "danse"
+   "action_foule": "danse",
+   "camera2": {
+    "plan": "orbite",
+    "cible": "moinoel"
+   }
   }
- ]
+ ],
+ "accroche": "Ici, il faut courir plus vite que le Père Noël"
 }
