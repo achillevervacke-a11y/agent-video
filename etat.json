@@ -570,6 +570,55 @@
    },
    "sources": [],
    "date": "06/12"
+  },
+  {
+   "numero": 14,
+   "titre": "La Voix du Cimetière",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 14,
+   "resume": "Inès doit traverser le cimetière de nuit en suivant la légende locale. Une voix mystérieuse imite ses proches pour la forcer à s'arrêter. Malgré sa frayeur, Inès rentre chez elle mais le danger la suit.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Ne pas s'arrêter quand une voix t'appelle.",
+   "decor": {
+    "personnages": {
+     "Inès": {
+      "peau": "#f1c27d",
+      "haut": "#334455",
+      "bas": "#111122",
+      "cheveux": "#221100",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 0.95,
+      "accessoires": []
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "Il a refusé de rentrer chez lui… #roblox #shorts",
+     "https://www.youtube.com/watch?v=XLj2YPkB6Z8"
+    ],
+    [
+     "Le Dernier Jeu de l’École…  #roblox #shorts",
+     "https://www.youtube.com/watch?v=NwyDSF_hDJw"
+    ],
+    [
+     "CETTE JOUEUSE ROBLOX EST MORTE !! 💀 #roblox #horreur",
+     "https://www.youtube.com/watch?v=g092JgsMu0I"
+    ]
+   ],
+   "date": "06/12"
   }
  ]
 }

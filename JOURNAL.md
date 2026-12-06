@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 14 | 06/12 | La Voix du Cimetière | monstre | 1 | non |
 | 13 | 06/12 | La dame du cimetière | libre | 1 | non |
 | 12 | 06/12 | La Règle du Tchikibrrr 👹 | monstre | 1 | non |
 | 11 | 05/12 | La Baguette du Champion 🥖 | libre | 1 | non |
