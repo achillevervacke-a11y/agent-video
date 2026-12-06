@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 16 | 06/12 | Le Dab Interdit ☃️ | libre | 1 | non |
 | 15 | 06/12 | Le Géant Sportif | monstre | 1 | non |
 | 14 | 06/12 | La Voix du Cimetière | monstre | 1 | non |
 | 13 | 06/12 | La dame du cimetière | libre | 1 | non |

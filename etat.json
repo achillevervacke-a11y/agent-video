@@ -680,6 +680,67 @@
     ]
    ],
    "date": "06/12"
+  },
+  {
+   "numero": 16,
+   "titre": "Le Dab Interdit ☃️",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 16,
+   "resume": "Dans sa ville, Sacha fait un dab involontaire devant un bonhomme de neige. La créature géante de glace se réveille pour une battle de danse acharnée. Sacha gagne le trophée ultime grâce à un twerk mémorable.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Interdiction de dabber devant la neige",
+   "decor": {
+    "personnages": {
+     "Sacha": {
+      "peau": "#f1c27d",
+      "haut": "#ff4500",
+      "bas": "#1e90ff",
+      "cheveux": "#4a2e12",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "Geant": {
+      "peau": "#ffffff",
+      "haut": "#ffffff",
+      "bas": "#ffffff",
+      "cheveux": "#000000",
+      "chapeau": "#2747a8",
+      "coiffure": "chauve",
+      "taille": 1.2,
+      "accessoires": [
+       "bonnet"
+      ]
+     }
+    },
+    "ton": "derision"
+   },
+   "sources": [
+    [
+     "Respirer Est Payant 💨",
+     "https://www.youtube.com/watch?v=ft6kS25nneE"
+    ],
+    [
+     "Ma Ville Est Coupée En Deux 🧱",
+     "https://www.youtube.com/watch?v=v0sLOKdOoT4"
+    ],
+    [
+     "Ma Ville Est En Chocolat 🍫",
+     "https://www.youtube.com/watch?v=Qakqk8g64QA"
+    ],
+    [
+     "Toute Ma Ville Est En Prison ⛓",
+     "https://www.youtube.com/watch?v=uB2xjLwCiis"
+    ],
+    [
+     "Ma Ville Est Un Labyrinthe 🌀",
+     "https://www.youtube.com/watch?v=_TXzZzNMDBM"
+    ]
+   ],
+   "date": "06/12"
   }
  ]
 }
