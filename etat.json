@@ -619,6 +619,67 @@
     ]
    ],
    "date": "06/12"
+  },
+  {
+   "numero": 15,
+   "titre": "Le Géant Sportif",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 15,
+   "resume": "Lina rencontre un géant sportif effrayant qui fait des pompes la nuit. En lui tendant sa gourde d'eau pour l'aider, elle brise une règle stricte et le transforme en danseur ridicule. Le monstre s'enfuit de honte devant les habitants.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Règle de la gourde violée",
+   "decor": {
+    "personnages": {
+     "Lina": {
+      "peau": "#f1c27d",
+      "haut": "#ff4488",
+      "bas": "#222244",
+      "cheveux": "#442211",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 0.85,
+      "accessoires": []
+     },
+     "monstre": {
+      "peau": "#22aa44",
+      "haut": "#115522",
+      "bas": "#003311",
+      "cheveux": "#000000",
+      "chapeau": "#2747a8",
+      "coiffure": "chauve",
+      "taille": 1.2,
+      "accessoires": [
+       "barbe"
+      ]
+     }
+    },
+    "ton": "derision"
+   },
+   "sources": [
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "Il a refusé de rentrer chez lui… #roblox #shorts",
+     "https://www.youtube.com/watch?v=XLj2YPkB6Z8"
+    ],
+    [
+     "Le Dernier Jeu de l’École…  #roblox #shorts",
+     "https://www.youtube.com/watch?v=NwyDSF_hDJw"
+    ],
+    [
+     "CETTE JOUEUSE ROBLOX EST MORTE !! 💀 #roblox #horreur",
+     "https://www.youtube.com/watch?v=g092JgsMu0I"
+    ]
+   ],
+   "date": "06/12"
   }
  ]
 }
