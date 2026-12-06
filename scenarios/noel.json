@@ -697,18 +697,20 @@
     }
    ],
    "camera": {
-    "plan": "face",
+    "plan": "zoom",
     "cible": "moinoel"
    },
    "effets": [
     {
-     "type": "cri",
-     "texte": "TCHIKI BRRR !",
-     "n": 2
+     "type": "boum",
+     "texte": "TCHIKI BRRR !"
+    },
+    {
+     "type": "flash"
     }
    ],
    "foule": 10,
-   "action_foule": "danse",
+   "action_foule": "twerk",
    "camera2": {
     "plan": "orbite",
     "cible": "moinoel"

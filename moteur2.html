@@ -116,9 +116,9 @@ switch(a){
 case 'marche':case 'recule':{const s=sn(t*8);o.lg=s*.6;o.rg=-s*.6;o.lk=Math.max(0,s)*.7;o.rk=Math.max(0,-s)*.7;o.la=-s*.5;o.ra=s*.5;o.lel=o.rel=-.25;o.y=Math.abs(s)*.05;break}
 case 'court':{const s=sn(t*13);o.lg=s;o.rg=-s;o.lk=.2+Math.max(0,s)*1.4;o.rk=.2+Math.max(0,-s)*1.4;o.la=-s*.9;o.ra=s*.9;o.lel=o.rel=-1.3;o.pen=.25;o.y=Math.abs(s)*.16;o.sw=s*.05;break}
 case 'saute':{const k=Math.abs(sn(t*5.5));o.y=k*.85;o.la=o.ra=-(1.5+k*1.2);o.lk=o.rk=(1-k)*.9;o.lg=o.rg=-(1-k)*.5;break}
-case 'danse':{const s=sn(t*11.6),c=cs(t*11.6);o.y=Math.abs(s)*.14;o.sw=s*.1;o.la=-2.2+c*.5;o.ra=-2.2-c*.5;o.el=o.er=.5;o.lel=o.rel=-.4;o.lk=o.rk=.4+(1-Math.abs(s))*.3;o.lg=o.rg=-.2;o.hy=s*.15;o.yw=sn(t*5.8)*.5;break}
-case 'twerk':{const s=sn(t*23);o.pen=.7+s*.1;o.y=-.38+Math.abs(s)*.05;o.lg=o.rg=-.55;o.lk=o.rk=.95;o.gz=.25;o.la=o.ra=-.55;o.lel=o.rel=-.15;o.hx=-.6;o.hy=sn(t*11.6)*.08;o.sw=s*.12;break}
-case 'floss':{const s=sn(t*11.6);o.el=-s*.9;o.er=s*.9;o.la=o.ra=-.5;o.sw=-s*.3;o.lk=o.rk=.3+.2*sn(t*23);o.lg=o.rg=-.1;o.y=-.08;o.yw=s*.2;o.hy=s*.1;break}
+case 'danse':{const s=sn(t*11.6),c=cs(t*11.6);o.y=Math.abs(s)*.3;o.sw=s*.22;o.la=-2.2+c*.5;o.ra=-2.2-c*.5;o.el=o.er=.5;o.lel=o.rel=-.4;o.lk=o.rk=.4+(1-Math.abs(s))*.3;o.lg=o.rg=-.2;o.hy=s*.3;o.yw=sn(t*5.8)*.9;break}
+case 'twerk':{const s=sn(t*23),m=sn(t*11.6);o.pen=.85+s*.28;o.y=-.45+Math.abs(s)*.16;o.lg=o.rg=-.7+m*.2;o.lk=o.rk=1.15+s*.3;o.gz=.4;o.la=o.ra=-.55+m*.3;o.lel=o.rel=-.15;o.hx=-.7;o.hy=m*.22;o.sw=s*.38;o.yw=m*.7;break}
+case 'floss':{const s=sn(t*11.6);o.el=-s*1.5;o.er=s*1.5;o.la=o.ra=-.6;o.sw=-s*.55;o.lk=o.rk=.5+.3*sn(t*23);o.lg=o.rg=-.2;o.y=-.15+Math.abs(sn(t*23))*.1;o.yw=s*.5;o.hy=s*.25;break}
 case 'dab':{const k=Math.min(1,ut*6);o.hx=.6*k;o.er=2.5*k;o.ra=-.1*k;o.rel=-.1*k;o.la=-1.3*k;o.lel=-1.9*k;o.el=-.4*k;o.hy=-.3*k;o.pen=.15*k;break}
 case 'robot':{const q=Math.round(sn(t*5)*1.5)/1.5,u=Math.max(0,q),v=Math.max(0,-q);o.la=-1.5708*u;o.lel=-1.5708*u;o.ra=-1.5708*v;o.rel=-1.5708*v;o.lg=-.5*u;o.rg=-.5*v;o.hs=q*.5;break}
 case 'claque':{const s=Math.abs(sn(t*9));o.la=o.ra=-1.1;o.lel=o.rel=-.9;o.el=o.er=-.45+s*.5;o.y=s*.05;break}
@@ -140,7 +140,8 @@ function perso(def,x,z,yaw,t,o_){const d=Object.assign({},BASE,def),acc=d.access
 const tt=['danse','twerk','floss','claque'].includes(a)?t:t+(o_.off||0),po=poseDe(a,tt,ut);let h=o_.humeur||'ok';
 if(a=='tremble'){x+=sn(t*47)*.025;h=o_.humeur||'peur'}
 if(a=='recule')yaw+=Math.PI;yaw+=po.yw;
-let P=M(T(x,po.y*s,z),RY(yaw),S(s,s,s));
+const dn=['danse','twerk','floss','dab','robot'].includes(a),pop=dn?(ut<.32?(ut<.06?0:Math.min(1,(ut-.06)/.26)):1):1,gr=dn?1.18*(pop<1?1+.55*Math.sin(pop*3.14159)-.0:1)*pop:1;
+let P=M(T(x,po.y*s,z),RY(yaw),S(s*gr,s*gr,s*gr));
 if(a=='tombe'){const k=Math.min(1,ut*2.2);P=M(P,T(0,.25*k,0),RX(k*k*1.45));h='peur'}
 if(a=='dort'){P=M(T(x,1.13,z),RY(yaw),T(0,0,1),RX(-1.5708),S(s,s,s));h='dort'}
 if(a=='pompes'){const k=sn(t*6)*.14;P=M(T(x,.42+k,z),RY(yaw),T(0,0,-1.1),RX(1.45),S(s,s,s))}
@@ -228,7 +229,7 @@ else if(pl=='large'){C=[P.x*.4,1.4,P.z-2];E=e_(cote*(2.2-camp*1.2),3.6-camp*.4,P
 else if(pl=='plongee'){C=[P.x,.6,P.z-.6];E=e_(P.x+cote*(2-camp*1.5),dedans?5.3-camp*.5:8.5-camp,P.z+(dedans?4.6:5.5));F=dedans?54:48}
 else if(pl=='contreplongee'){C=[P.x,hy,P.z];E=e_(P.x+cote*1.4,.35,P.z+3.8-camp*.8);F=54}
 else if(pl=='orbite'){C=[P.x,hy-.2,P.z];const an=camp*1.5+cote;E=e_(P.x+Math.sin(an)*4.2,hy+.4,P.z+Math.cos(an)*4.2);F=48}
-else if(pl=='zoom'){C=[P.x,hy-.1,P.z];E=e_(P.x+cote*.5,hy+.1,P.z+6.5-camp*4.4);F=44}
+else if(pl=='zoom'){C=[P.x,hy-.1,P.z];E=e_(P.x+cote*.5,hy+.1,P.z+7.2-camp*3);F=44}
 else if(pl=='suivi'){C=[P.x,1.35,P.z+.3];E=e_(P.x+cote*3.6,2.1,P.z+4.6-camp*.5);F=50}
 else if(pl=='face'){C=[P.x,1.5,P.z];E=e_(P.x+cote*.4,2,P.z+6-camp);F=46}
 else{C=[P.x,1.45,P.z];E=e_(P.x+cote*(2.4-camp*.9),2.7,P.z+5.4-camp*.7)}
