@@ -4,8 +4,9 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 19 | 07/12 | La Lanterne de l'Ombre | ville | 1 | non |
 | 18 | 07/12 | Le Panier Interdit 🏀 | libre | 1 | non |
-| 17 | 07/12 | Le Monstre du Pyjama 🧦 | monstre | 1 | non |
+| 17 | 07/12 | Le Piège Adhésif | ville | 1 | non |
 | 16 | 06/12 | Le Dab Interdit ☃️ | libre | 1 | non |
 | 15 | 06/12 | Le Géant Sportif | monstre | 1 | non |
 | 14 | 06/12 | La Voix du Cimetière | monstre | 1 | non |

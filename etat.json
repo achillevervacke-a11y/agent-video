@@ -854,6 +854,48 @@
     ]
    ],
    "date": "07/12"
+  },
+  {
+   "numero": 19,
+   "titre": "La Lanterne de l'Ombre",
+   "univers": "ville",
+   "episode": 1,
+   "serie": 19,
+   "resume": "Dans sa ville, Malo doit respecter la règle d'interdiction d'éteindre sa lumière. Un monstre à tête de lanterne le piège et lui envoie un SMS incitant à souffler sa mèche. Malo ruse en dissimulant sa lanterne allumée sous son manteau pour échapper au danger.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Cacher la lumière sans l'éteindre pour tromper le monstre.",
+   "decor": {
+    "pull": "#8a62c0",
+    "cheveux": "#b9762f",
+    "porte": "#7b3f2a",
+    "mur": "#9a8087",
+    "facade": "#66798a",
+    "creature": 1
+   },
+   "sources": [
+    [
+     "Respirer Est Payant 💨",
+     "https://www.youtube.com/watch?v=ft6kS25nneE"
+    ],
+    [
+     "Ma Ville Est Coupée En Deux 🧱",
+     "https://www.youtube.com/watch?v=v0sLOKdOoT4"
+    ],
+    [
+     "Dans cette ville, tu ne peux dire que 3 MOTS jusqu’à 18 ANS… 😱",
+     "https://www.youtube.com/watch?v=ZR47tR2tl5Q"
+    ],
+    [
+     "Toute Ma Ville Est En Prison ⛓",
+     "https://www.youtube.com/watch?v=uB2xjLwCiis"
+    ],
+    [
+     "Ma Ville Est Un Labyrinthe 🌀",
+     "https://www.youtube.com/watch?v=_TXzZzNMDBM"
+    ]
+   ],
+   "date": "07/12"
   }
  ]
 }
