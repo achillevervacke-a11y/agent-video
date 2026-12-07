@@ -783,6 +783,77 @@
     ]
    ],
    "date": "07/12"
+  },
+  {
+   "numero": 18,
+   "titre": "Le Panier Interdit 🏀",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 18,
+   "resume": "Inès vit dans une ville où rater un panier de basket déclenche la fureur du Géant Arbitre. Condamnée à faire cent pompes, elle profite de la punition pour développer une force surhumaine. Lors de son lancer suivant, Inès détruit le panier et force le monstre à subir sa propre règle.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Un lancer raté déclenche des pompes punitives extrêmes.",
+   "decor": {
+    "personnages": {
+     "Inès": {
+      "peau": "#f3c299",
+      "haut": "#ff3366",
+      "bas": "#222244",
+      "cheveux": "#331100",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 0.95,
+      "accessoires": []
+     },
+     "Tom": {
+      "peau": "#e0b088",
+      "haut": "#3388ff",
+      "bas": "#111122",
+      "cheveux": "#ffaa00",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "Arbitre": {
+      "peau": "#22aa44",
+      "haut": "#111111",
+      "bas": "#ffffff",
+      "cheveux": "#000000",
+      "chapeau": "#2747a8",
+      "coiffure": "chauve",
+      "taille": 1.25,
+      "accessoires": [
+       "casquette"
+      ]
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Respirer Est Payant 💨",
+     "https://www.youtube.com/watch?v=ft6kS25nneE"
+    ],
+    [
+     "Ma Ville Est Coupée En Deux 🧱",
+     "https://www.youtube.com/watch?v=v0sLOKdOoT4"
+    ],
+    [
+     "Ma Ville Est En Chocolat 🍫",
+     "https://www.youtube.com/watch?v=Qakqk8g64QA"
+    ],
+    [
+     "Toute Ma Ville Est En Prison ⛓",
+     "https://www.youtube.com/watch?v=uB2xjLwCiis"
+    ],
+    [
+     "Ma Ville Est Un Labyrinthe 🌀",
+     "https://www.youtube.com/watch?v=_TXzZzNMDBM"
+    ]
+   ],
+   "date": "07/12"
   }
  ]
 }
