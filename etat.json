@@ -896,6 +896,55 @@
     ]
    ],
    "date": "07/12"
+  },
+  {
+   "numero": 20,
+   "titre": "Ne te retourne jamais",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 20,
+   "resume": "Yanis découvre que son reflet dans le miroir refuse de bouger à minuit pile. Il se rappelle la terrible légende qui interdit formellement de tourner le dos sous peine d'être remplacé. Malgré les voix terrifiantes qui tentent de le piéger, Yanis résiste mais la chute réserve une surprise atroce.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Ne jamais tourner le dos au miroir figé.",
+   "decor": {
+    "personnages": {
+     "Yanis": {
+      "peau": "#f0c090",
+      "haut": "#1e293b",
+      "bas": "#0f172a",
+      "cheveux": "#1c1917",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": []
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "Le Dernier Jeu de l’École…  #roblox #shorts",
+     "https://www.youtube.com/watch?v=NwyDSF_hDJw"
+    ],
+    [
+     "Dans cette ville, ne lui dis JAMAIS ton prénom… 😨",
+     "https://www.youtube.com/watch?v=C59ldy9XZ68"
+    ],
+    [
+     "CETTE JOUEUSE ROBLOX EST MORTE !! 💀 #roblox #horreur",
+     "https://www.youtube.com/watch?v=g092JgsMu0I"
+    ]
+   ],
+   "date": "07/12"
   }
  ]
 }
