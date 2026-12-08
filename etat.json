@@ -945,6 +945,47 @@
     ]
    ],
    "date": "07/12"
+  },
+  {
+   "numero": 21,
+   "titre": "La dame du cimetière",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 21,
+   "resume": "Théo rate son bus et rentre à pied, suivi par des feux follets puis par la Dame blanche, qui l'accompagne jusque chez lui et lui murmure de ne pas se retourner.",
+   "question": "",
+   "vote": false,
+   "mecanique": "légende de la Dame blanche",
+   "decor": {
+    "personnages": {
+     "moi": {
+      "peau": "#f0bd92",
+      "haut": "#d9d4cc",
+      "bas": "#2f3b5c",
+      "cheveux": "#2a1c18",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "papi": {
+      "peau": "#f0bd92",
+      "haut": "#8a6a50",
+      "bas": "#4a4a52",
+      "cheveux": "#e8e8ee",
+      "chapeau": "#2747a8",
+      "coiffure": "chauve",
+      "taille": 1.0,
+      "accessoires": [
+       "moustache",
+       "lunettes"
+      ]
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [],
+   "date": "08/12"
   }
  ]
 }
