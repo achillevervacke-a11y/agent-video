@@ -138,7 +138,7 @@ Histoires déjà faites, à ne pas répéter :
 {chr(10).join('- ' + x for x in deja) or '- aucune'}
 Plans disponibles (n'en invente aucun, et ne raconte que ce que ces plans peuvent montrer) :
 {json.dumps(plans, ensure_ascii=False, indent=1)}
-Réponds en JSON : {{"titre":"","accroche":"","mecanique":"la mécanique utilisée, 10 mots maximum","regle":"moins de 40 caractères","heure":"22:03","expediteur":"","message":"6 mots maximum",
+Réponds en JSON : {{"titre":"","accroche":"","commentaire":null,"mecanique":"la mécanique utilisée, 10 mots maximum","regle":"moins de 40 caractères","heure":"22:03","expediteur":"","message":"6 mots maximum",
 "scenes":[{{"plan":"","texte":""}}],"question":"question OUI/NON de moins de 45 caractères","resume":"résumé en 3 phrases de toute l'histoire jusqu'ici, avec le nom du héros"}}
 12 à 15 scènes, 200 à 230 mots au total. Compte les mots avant de répondre."""
     for _ in range(5):
@@ -211,14 +211,17 @@ def normaliser(h, univers=None):
         effets = [{"type": e["type"], "texte": str(e.get("texte", ""))[:22], "n": int(nombre(e.get("n", 2), 1, 4, 2)), "qui": e.get("qui")}
                   for e in s.get("effets", [])[:3] if e.get("type") in EFFETS and (e["type"] not in ("cri", "bulle") or e.get("texte"))]
         scenes.append({"texte": str(s["texte"]).strip(), "lieu": parmi(s.get("lieu"), LIEUX), "moment": parmi(s.get("moment"), MOMENTS), "neige": bool(s.get("neige")),
-                       "acteurs": acteurs, "objets": objets, "effets": effets, "foule": int(nombre(s.get("foule"), 0, 12)),
+                       "chiffre": int(nombre(s.get("chiffre"), 0, 9)) or None, "acteurs": acteurs, "objets": objets, "effets": effets, "foule": int(nombre(s.get("foule"), 0, 12)),
                        "action_foule": parmi(s.get("action_foule"), ACTIONS), "camera": {"plan": parmi(cam.get("plan"), PLANS_CAMERA), "cible": cam.get("cible")}, **({"camera2": {"plan": parmi(cam2.get("plan"), PLANS_CAMERA), "cible": cam2.get("cible")}} if cam2 else {})})
     mots = sum(len(s["texte"].split()) for s in scenes)
     if not 150 <= mots <= 250: raise ValueError(f"{mots} mots, il en faut 190 à 220")
     if univers == "monstre" and not any(o["type"] in MONSTRES for s in scenes for o in s["objets"]):
         raise ValueError("il faut montrer le monstre (type de décor parmi " + ", ".join(MONSTRES) + ")")
     if len({s["lieu"] for s in scenes}) < 3: raise ValueError("utilise au moins 3 lieux différents")
-    return dict(h, accroche=str(h.get("accroche", ""))[:60], personnages=persos, inventions=inventions, scenes=scenes, regle=str(h.get("regle", "")))
+    com = h.get("commentaire") if isinstance(h.get("commentaire"), dict) else None
+    if com and str(com.get("texte", "")).strip(): com = {"texte": str(com["texte"])[:80], "auteur": str(com.get("auteur", "curieux"))[:18].replace("@", "")}
+    else: com = None
+    return dict(h, commentaire=com, accroche=str(h.get("accroche", ""))[:60], personnages=persos, inventions=inventions, scenes=scenes, regle=str(h.get("regle", "")))
 
 def ecrire_libre(mission, anciens, inspiration, deja, idee, univers="libre", ton="derision"):
     lire = lambda f: open(f, encoding="utf-8").read() if os.path.exists(f) else ""
@@ -252,6 +255,8 @@ personnages : {{"nom":{{"peau","haut","bas","cheveux","chapeau" (couleurs #rrggb
 
 RYTHME : vidéo TikTok qui accroche, faite pour être regardée jusqu'au bout et revue en boucle : la dernière phrase relance ou répond à la première. Sans aucune introduction ni remerciement. Écris 18 à 24 scènes COURTES (une phrase de 6 à 12 mots), 190 à 220 mots au total, au moins 3 lieux. La toute première scène montre déjà l'image la plus choquante ou la plus drôle de l'histoire, pas une introduction calme. Chaque scène change d'angle ; pour les scènes importantes ajoute "camera2" (même format que camera) : un deuxième plan qui coupe au milieu de la scène.
 JEU D'ACTEUR : fais VRAIMENT jouer les personnages : le personnage qui dit la phrase a l'action "parle" (sa bouche bouge), les réactions sont visibles (humeur surpris, rire, pleure, crie ; actions choc, crie, rire, pleure, pointe, recule), et dès que le thème s'y prête mets des danses de mèmes (twerk, floss, dab, danse, robot, claque) avec foule et action_foule. Les danses sont EXAGÉRÉES : le danseur et la foule APPARAISSENT D'UN COUP en grand (la scène de danse commence directement sur le twerk/floss/dab, avec effet boum ou flash et plan zoom ou orbite). Utilise l'humeur et l'action qui correspondent exactement à la phrase.
+MARQUAGE : entoure de *astérisques* 1 à 2 mots forts par phrase (ils s'affichent en jaune, ex. « Il a *disparu* à *minuit* »).
+Facultatif : "chiffre" (1 à 5) dans une scène pour une liste numérotée affichée en gros (« règle 1 », « règle 2 »…), et "commentaire" {{"texte":"question d'un internaute que la vidéo réexplique, ex. « raconte l'histoire de la dame blanche »","auteur":"pseudo inventé"}} pour le format « Réponds au commentaire de… ».
 "accroche" : 4 à 8 mots chocs affichés en haut au début (ex. « Ne réponds JAMAIS à cette voix »). {'Montre le monstre avec un objet de décor de type ' + '/'.join(MONSTRES) + ' (couleur au choix pour loup et geant), pas avant la scène 6, et des scènes de nuit (moment nuit), plusieurs lieux sombres (foret, cimetiere, couloir, rue).' if univers == "monstre" else 'La première phrase commence par « Dans ma ville, ».'}
 Réponds en JSON : {{"titre":"","mecanique":"10 mots maximum","question":"question OUI/NON de moins de 45 caractères","resume":"3 phrases avec le nom du héros","personnages":{{}},"inventions":{{}},"scenes":[{{"texte":"","lieu":"","moment":"","neige":false,"acteurs":[],"objets":[],"camera":{{}},"camera2":{{}},"effets":[],"foule":0,"action_foule":"immobile"}}]}}"""
     for _ in range(5):
@@ -373,7 +378,7 @@ def rendre(h, etiquette, vote, d):
     fin = dict(h["scenes"][-1], texte="", effets=[], vote=True) if libre else {"plan": "vote", "texte": ""}
     liste = h["scenes"] + ([fin] if vote else [])
     est_vote = lambda s: s.get("vote") or s.get("plan") == "vote"
-    textes = [h["question"] + " Réponds oui ou non en commentaire." if est_vote(s) else s["texte"] for s in liste]
+    textes = [h["question"] + " Réponds oui ou non en commentaire." if est_vote(s) else s["texte"].replace("*", "") for s in liste]
     mots = sum(len(t.split()) for t in textes)
     son = raccourcir(accelerer(raccourcir(voix(textes)), mots))
     pistes = decouper(son, textes); scenes = []
