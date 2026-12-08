@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 22 | 08/12 | Le Treizième Coup du Miroir | monstre | 1 | non |
 | 21 | 08/12 | La dame du cimetière | libre | 1 | non |
 | 20 | 07/12 | Ne te retourne jamais | monstre | 1 | non |
 | 19 | 07/12 | La Lanterne de l'Ombre | ville | 1 | non |
