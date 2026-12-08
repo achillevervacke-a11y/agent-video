@@ -1048,50 +1048,40 @@
   },
   {
    "numero": 23,
-   "titre": "Le Piège de l'Éternuement 🤧",
+   "titre": "Les Chaussettes Interdites 🧦",
    "univers": "libre",
    "episode": 1,
    "serie": 23,
-   "resume": "Dans la ville de Yanis, la règle interdit d'éternuer sans donner son manteau à un voisin. Malade en plein hiver, Yanis crée une invention absurde pour bloquer ses éternuements. Un retournement inattendu va faire de lui le personnage le plus important de la ville.",
+   "resume": "Dans sa ville, Malo enfile par erreur des chaussettes rouges interdites. Le terrifiant Monstre Aspirateur surgit pour lui aspirer les pieds. Grâce à une danse robotique survoltée avec Tom, Malo parvient à piéger le monstre.",
    "question": "",
    "vote": false,
-   "mecanique": "Perdre son manteau en éternuant",
+   "mecanique": "Règle absurde sur les chaussettes avec monstre aspirateur",
    "decor": {
     "personnages": {
-     "Yanis": {
-      "peau": "#ffdbac",
-      "haut": "#3366cc",
-      "bas": "#1a1a1a",
-      "cheveux": "#2b1d0c",
+     "Malo": {
+      "peau": "#ffcc99",
+      "haut": "#3366ff",
+      "bas": "#333333",
+      "cheveux": "#663300",
       "chapeau": "#2747a8",
-      "coiffure": "houppe",
+      "coiffure": "court",
       "taille": 1.0,
       "accessoires": []
      },
-     "Malo": {
-      "peau": "#f1c27d",
-      "haut": "#e74c3c",
-      "bas": "#2c3e50",
-      "cheveux": "#e67e22",
+     "Tom": {
+      "peau": "#ffe0bd",
+      "haut": "#ff9900",
+      "bas": "#111111",
+      "cheveux": "#ffff66",
       "chapeau": "#2747a8",
-      "coiffure": "court",
+      "coiffure": "houppe",
       "taille": 0.95,
-      "accessoires": []
-     },
-     "Maire": {
-      "peau": "#ffdbac",
-      "haut": "#f1c40f",
-      "bas": "#2c3e50",
-      "cheveux": "#ecf0f1",
-      "chapeau": "#2747a8",
-      "coiffure": "court",
-      "taille": 1.05,
       "accessoires": [
-       "chaine"
+       "lunettes"
       ]
      }
     },
-    "ton": "derision"
+    "ton": "serieux"
    },
    "sources": [
     [
