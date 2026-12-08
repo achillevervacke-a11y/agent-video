@@ -989,28 +989,38 @@
   },
   {
    "numero": 22,
-   "titre": "Le Treizième Coup du Miroir",
+   "titre": "La Règle du Zip de Minuit 🧥",
    "univers": "monstre",
    "episode": 1,
    "serie": 22,
-   "resume": "Inès travaille tard dans une antique boutique de quartier. La légende raconte que si l'horloge maudite sonne treize coups, il ne faut surtout pas fixer le miroir du couloir. Prise de panique et trompée par un message mystérieux, Inès commet l'erreur fatale.",
+   "resume": "Lina affronte la légende du Monstre Mousse qui n'imsupporte le bruit des fermetures éclair. Quand Lucas rompt la règle, le monstre les force à faire du sport intense. Lina détend l'atmosphère avec une danse absurde.",
    "question": "",
    "vote": false,
-   "mecanique": "Une horloge sonne 13 fois",
+   "mecanique": "Ne pas zippe sa veste sous peine de punition sportive",
    "decor": {
     "personnages": {
-     "Ines": {
-      "peau": "#f5c29b",
-      "haut": "#aa2233",
-      "bas": "#1a1a2e",
-      "cheveux": "#2c1d11",
+     "Lina": {
+      "peau": "#ffd1dc",
+      "haut": "#ff4081",
+      "bas": "#3f51b5",
+      "cheveux": "#4a2c11",
       "chapeau": "#2747a8",
       "coiffure": "long",
       "taille": 1.0,
       "accessoires": []
+     },
+     "Lucas": {
+      "peau": "#ffe0bd",
+      "haut": "#4caf50",
+      "bas": "#212121",
+      "cheveux": "#212121",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.05,
+      "accessoires": []
      }
     },
-    "ton": "serieux"
+    "ton": "derision"
    },
    "sources": [
     [
