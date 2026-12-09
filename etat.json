@@ -1109,28 +1109,38 @@
   },
   {
    "numero": 24,
-   "titre": "La Règle du Pas Pair",
+   "titre": "Le Monstre Bubble 🍬",
    "univers": "monstre",
    "episode": 1,
    "serie": 24,
-   "resume": "Jade marche seule dans la nuit en devant respecter un nombre pair de pas. Prise de terreur, elle fait accidentellement un pas impair en fuyant. La malédiction s'accomplit et piège Jade de la plus terrible des manières.",
+   "resume": "Yanis brise la règle de sa ville en faisant une bulle de chewing-gum la nuit. Un monstre rose collant apparaît mais se retrouve coincé par sa propre bouche. Yanis l'explose avec une menthe mais se retrouve piégé à son tour.",
    "question": "",
    "vote": false,
-   "mecanique": "Compter ses pas pour éviter son ombre",
+   "mecanique": "Histoire de monstre absurde avec règle nocturne et chute circulaire",
    "decor": {
     "personnages": {
-     "Jade": {
-      "peau": "#ffdbac",
-      "haut": "#2c3e50",
-      "bas": "#1a252f",
-      "cheveux": "#4a3525",
+     "Yanis": {
+      "peau": "#ffcc99",
+      "haut": "#ff3300",
+      "bas": "#111111",
+      "cheveux": "#331100",
       "chapeau": "#2747a8",
-      "coiffure": "long",
+      "coiffure": "court",
       "taille": 1.0,
+      "accessoires": []
+     },
+     "Sami": {
+      "peau": "#e0ac69",
+      "haut": "#00cc66",
+      "bas": "#222222",
+      "cheveux": "#000000",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 0.95,
       "accessoires": []
      }
     },
-    "ton": "serieux"
+    "ton": "derision"
    },
    "sources": [
     [
