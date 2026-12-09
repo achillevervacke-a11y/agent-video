@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 25 | 09/12 | Le Pull Interdit 🎄 | libre | 1 | non |
 | 24 | 09/12 | Le Monstre Bubble 🍬 | monstre | 1 | non |
 | 23 | 08/12 | Les Chaussettes Interdites 🧦 | libre | 1 | non |
 | 22 | 08/12 | La Règle du Zip de Minuit 🧥 | monstre | 1 | non |

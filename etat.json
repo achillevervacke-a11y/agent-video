@@ -1165,6 +1165,79 @@
     ]
    ],
    "date": "09/12"
+  },
+  {
+   "numero": 25,
+   "titre": "Le Pull Interdit 🎄",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 25,
+   "resume": "Dans la ville de Malo, porter un pull moche est une obligation stricte sous peine de subir la colère du Monstre Tricot. Fatigué des démangeaisons, Malo tente d'aller en cours avec un blouson stylé en cuir. Pour échapper au monstre géant et à son canon à laine, il livre une course effrénée avant de découvrir la triste raison de cette attaque.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Un pull moche est obligatoire sous peine de poursuite.",
+   "decor": {
+    "personnages": {
+     "Malo": {
+      "peau": "#ffcc99",
+      "haut": "#222222",
+      "bas": "#111111",
+      "cheveux": "#553311",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": [
+       "casquette"
+      ]
+     },
+     "Monstre": {
+      "peau": "#cc3333",
+      "haut": "#008833",
+      "bas": "#aa0000",
+      "cheveux": "#ffffff",
+      "chapeau": "#2747a8",
+      "coiffure": "boule",
+      "taille": 1.25,
+      "accessoires": [
+       "bonnet"
+      ]
+     },
+     "Hugo": {
+      "peau": "#e0ac69",
+      "haut": "#ff3399",
+      "bas": "#002266",
+      "cheveux": "#111111",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 0.95,
+      "accessoires": []
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Ma Ville Est Coupée En Deux 🧱",
+     "https://www.youtube.com/watch?v=v0sLOKdOoT4"
+    ],
+    [
+     "Ma Ville Est En Chocolat 🍫",
+     "https://www.youtube.com/watch?v=Qakqk8g64QA"
+    ],
+    [
+     "Toute Ma Ville Est En Prison ⛓",
+     "https://www.youtube.com/watch?v=uB2xjLwCiis"
+    ],
+    [
+     "Ma Ville Est Un Labyrinthe 🌀",
+     "https://www.youtube.com/watch?v=_TXzZzNMDBM"
+    ],
+    [
+     "Dans cette ville, il y a 2 teams ! Allo Doudou 📞 ou Equilibre chinois 🈲 ?",
+     "https://www.youtube.com/watch?v=-49v8Qz5-gM"
+    ]
+   ],
+   "date": "09/12"
   }
  ]
 }
