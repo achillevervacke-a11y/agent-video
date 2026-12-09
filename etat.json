@@ -1106,6 +1106,55 @@
     ]
    ],
    "date": "08/12"
+  },
+  {
+   "numero": 24,
+   "titre": "La Règle du Pas Pair",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 24,
+   "resume": "Jade marche seule dans la nuit en devant respecter un nombre pair de pas. Prise de terreur, elle fait accidentellement un pas impair en fuyant. La malédiction s'accomplit et piège Jade de la plus terrible des manières.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Compter ses pas pour éviter son ombre",
+   "decor": {
+    "personnages": {
+     "Jade": {
+      "peau": "#ffdbac",
+      "haut": "#2c3e50",
+      "bas": "#1a252f",
+      "cheveux": "#4a3525",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 1.0,
+      "accessoires": []
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "The DARKEST roblox player story😭 (LilyMoonBean) #roblox #shorts #sadkid246",
+     "https://www.youtube.com/watch?v=szUyshC8zbM"
+    ],
+    [
+     "Le Dernier Jeu de l’École…  #roblox #shorts",
+     "https://www.youtube.com/watch?v=NwyDSF_hDJw"
+    ],
+    [
+     "Dans cette ville, ne lui dis JAMAIS ton prénom… 😨",
+     "https://www.youtube.com/watch?v=C59ldy9XZ68"
+    ]
+   ],
+   "date": "09/12"
   }
  ]
 }

@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 24 | 09/12 | La Règle du Pas Pair | monstre | 1 | non |
 | 23 | 08/12 | Les Chaussettes Interdites 🧦 | libre | 1 | non |
 | 22 | 08/12 | La Règle du Zip de Minuit 🧥 | monstre | 1 | non |
 | 21 | 08/12 | La dame du cimetière | libre | 1 | non |
