@@ -1238,6 +1238,65 @@
     ]
    ],
    "date": "09/12"
+  },
+  {
+   "numero": 26,
+   "titre": "L'Ombre au Visage Voleur 👁️",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 26,
+   "resume": "Dans un refuge isolé, Noé découvre la légende de l'Ombre Sans Visage. La créature imite les voix humaines pour forcer les habitants à la regarder. En brisant la règle, Noé perd son ami et se retrouve face à son propre double.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Ne regarde jamais ce qui imite ta voix.",
+   "decor": {
+    "personnages": {
+     "Noé": {
+      "peau": "#e0ac69",
+      "haut": "#1b263b",
+      "bas": "#415a77",
+      "cheveux": "#3d2314",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "Léo": {
+      "peau": "#f5c6a5",
+      "haut": "#7b2cbf",
+      "bas": "#240046",
+      "cheveux": "#111111",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 0.98,
+      "accessoires": []
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "En 1753, des pêcheurs norvégiens pensaient qu'un monstre immense dormait sous leurs bateaux.",
+     "https://www.youtube.com/watch?v=8Ib6c-fh4mw"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ],
+    [
+     "La récréation n’a jamais pris fin depuis 1986… #animation #roblox",
+     "https://www.youtube.com/watch?v=5GuaROO5ntU"
+    ],
+    [
+     "Le Dernier Jeu de l’École…  #roblox #shorts",
+     "https://www.youtube.com/watch?v=NwyDSF_hDJw"
+    ]
+   ],
+   "date": "11/12"
   }
  ]
 }
