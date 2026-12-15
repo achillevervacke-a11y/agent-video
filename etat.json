@@ -1297,6 +1297,67 @@
     ]
    ],
    "date": "11/12"
+  },
+  {
+   "numero": 27,
+   "titre": "La Règle du Casque à Frites 🍟",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 27,
+   "resume": "Dans la ville de Tom, manger des frites sans casque est strictement interdit. Un jour, Tom oublie son casque et réveille le Monstre Patate géant. Il réussit à se lier d'amitié avec la créature grâce à du ketchup.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Manger sans casque fait apparaître un monstre gourmand",
+   "decor": {
+    "personnages": {
+     "Tom": {
+      "peau": "#f4c2c2",
+      "haut": "#ff4500",
+      "bas": "#1e90ff",
+      "cheveux": "#8b4513",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "Lucas": {
+      "peau": "#ffe0bd",
+      "haut": "#008000",
+      "bas": "#111111",
+      "cheveux": "#000000",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": [
+       "casquette"
+      ]
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Dans cette ville on vit dans la bouche d'un crocodile géant.",
+     "https://www.youtube.com/watch?v=3ZX0Ca99QNw"
+    ],
+    [
+     "Dans cette ville, tu ne peux dire que 3 MOTS jusqu’à 18 ANS… 😱",
+     "https://www.youtube.com/watch?v=ZR47tR2tl5Q"
+    ],
+    [
+     "Dans cette ville dire ton prénom te rend riche",
+     "https://www.youtube.com/watch?v=SRqs5ATJstw"
+    ],
+    [
+     "Dans ma ville, tout le monde a un BBL. Moi, je suis plat comme une crêpe 🥞😭",
+     "https://www.youtube.com/watch?v=Tb6KnhjnirA"
+    ],
+    [
+     "Dans cette ville, il y a 2 teams ! Allo Doudou 📞 ou Equilibre chinois 🈲 ?",
+     "https://www.youtube.com/watch?v=-49v8Qz5-gM"
+    ]
+   ],
+   "date": "15/12"
   }
  ]
 }
