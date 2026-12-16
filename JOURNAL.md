@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 28 | 16/12 | Ne réponds JAMAIS à ce trois-coups 🚪 | monstre | 1 | non |
 | 27 | 15/12 | La Règle du Casque à Frites 🍟 | libre | 1 | non |
 | 26 | 11/12 | L'Ombre au Visage Voleur 👁️ | monstre | 1 | non |
 | 25 | 09/12 | Le Pull Interdit 🎄 | libre | 1 | non |

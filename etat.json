@@ -1358,6 +1358,55 @@
     ]
    ],
    "date": "15/12"
+  },
+  {
+   "numero": 28,
+   "titre": "Ne réponds JAMAIS à ce trois-coups 🚪",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 28,
+   "resume": "Yanis entend trois coups frappés à sa porte en pleine nuit. Confronté à une légende locale qui lui interdit d'interroger la voix, il tente d'échapper à l'entité. En se réfugiant dans la forêt, Yanis comprend trop tard la vérité.",
+   "question": "",
+   "vote": false,
+   "mecanique": "légende du frappeur nocturne",
+   "decor": {
+    "personnages": {
+     "Yanis": {
+      "peau": "#f0c8a0",
+      "haut": "#223344",
+      "bas": "#111122",
+      "cheveux": "#2a1a0a",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": []
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Si ton frère te chuchote « ne dors pas »… fais semblant de dormir 🌙 (légende algérienne)",
+     "https://www.youtube.com/watch?v=PXK3zNDEsNY"
+    ],
+    [
+     "En 1753, des pêcheurs norvégiens pensaient qu'un monstre immense dormait sous leurs bateaux.",
+     "https://www.youtube.com/watch?v=8Ib6c-fh4mw"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ],
+    [
+     "The DARKEST roblox player story😭 (LilyMoonBean) #roblox #shorts #sadkid246",
+     "https://www.youtube.com/watch?v=szUyshC8zbM"
+    ]
+   ],
+   "date": "16/12"
   }
  ]
 }
