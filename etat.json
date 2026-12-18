@@ -1407,6 +1407,75 @@
     ]
    ],
    "date": "16/12"
+  },
+  {
+   "numero": 29,
+   "titre": "La Toux Interdite",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 29,
+   "resume": "Dans la ville de Yanis, il est strictement interdit de tousser sous peine de subir la punition du Monstre Sirop. Frappé par une terrible grippe, Yanis tente désespérément de retenir un éternuement en pleine rue. Sa réaction explosive transforme le monstre redoutable en roi de la fête.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Tousser déclenche l'attaque du Monstre Sirop géant.",
+   "decor": {
+    "personnages": {
+     "Yanis": {
+      "peau": "#f1c27d",
+      "haut": "#e74c3c",
+      "bas": "#2c3e50",
+      "cheveux": "#2c3e50",
+      "chapeau": "#000000",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "Boulangere": {
+      "peau": "#ffdbac",
+      "haut": "#f1c40f",
+      "bas": "#ecf0f1",
+      "cheveux": "#e67e22",
+      "chapeau": "#ffffff",
+      "coiffure": "chignon",
+      "taille": 0.95,
+      "accessoires": []
+     },
+     "MonstreSirop": {
+      "peau": "#ff69b4",
+      "haut": "#ff1493",
+      "bas": "#c71585",
+      "cheveux": "#8b008b",
+      "chapeau": "#000000",
+      "coiffure": "chauve",
+      "taille": 1.2,
+      "accessoires": []
+     }
+    },
+    "ton": "derision"
+   },
+   "sources": [
+    [
+     "Dans cette ville on vit dans la bouche d'un crocodile géant.",
+     "https://www.youtube.com/watch?v=3ZX0Ca99QNw"
+    ],
+    [
+     "Dans cette ville tes pas te suivent",
+     "https://www.youtube.com/watch?v=iy3hgBgIywk"
+    ],
+    [
+     "Dans cette ville, tu ne peux dire que 3 MOTS jusqu’à 18 ANS… 😱",
+     "https://www.youtube.com/watch?v=ZR47tR2tl5Q"
+    ],
+    [
+     "Dans cette ville on vit sur le dos d'un caméléon géant",
+     "https://www.youtube.com/watch?v=nwhjtXn33Zo"
+    ],
+    [
+     "Dans cette ville dire ton prénom te rend riche",
+     "https://www.youtube.com/watch?v=SRqs5ATJstw"
+    ]
+   ],
+   "date": "18/12"
   }
  ]
 }
