@@ -1476,6 +1476,67 @@
     ]
    ],
    "date": "18/12"
+  },
+  {
+   "numero": 30,
+   "titre": "La Règle du Tchiki Brrr 🤧",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 30,
+   "resume": "Dans la ville de Sacha, oublier de dire un mot magique après avoir éternué réveille le Monstre Mouchoir. Pour lui échapper, Sacha doit affronter la créature dans un duel de fitness. Il finit par calmer le géant vexé grâce à un cri puissant.",
+   "question": "",
+   "vote": false,
+   "mecanique": "N'oublie jamais le mot magique après un éternuement",
+   "decor": {
+    "personnages": {
+     "Sacha": {
+      "peau": "#f5c6a5",
+      "haut": "#3366ff",
+      "bas": "#1a1a1a",
+      "cheveux": "#4a2c11",
+      "chapeau": "#000000",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": [
+       "casquette"
+      ]
+     },
+     "Monstre": {
+      "peau": "#ffffff",
+      "haut": "#f0f0f0",
+      "bas": "#ffffff",
+      "cheveux": "#ffffff",
+      "chapeau": "#ffffff",
+      "coiffure": "boule",
+      "taille": 1.2,
+      "accessoires": []
+     }
+    },
+    "ton": "derision"
+   },
+   "sources": [
+    [
+     "Si ton frère te chuchote « ne dors pas »… fais semblant de dormir 🌙 (légende algérienne)",
+     "https://www.youtube.com/watch?v=PXK3zNDEsNY"
+    ],
+    [
+     "En 1753, des pêcheurs norvégiens pensaient qu'un monstre immense dormait sous leurs bateaux.",
+     "https://www.youtube.com/watch?v=8Ib6c-fh4mw"
+    ],
+    [
+     "DORS, ou il te mange…",
+     "https://www.youtube.com/watch?v=QOrQWQW_J18"
+    ],
+    [
+     "Le Kraken : le monstre qui coule les navires 🦑",
+     "https://www.youtube.com/watch?v=-FfixywAcXs"
+    ],
+    [
+     "Le Jersey Devil : la créature née d'une malédiction 😱",
+     "https://www.youtube.com/watch?v=4gtO6VLAedk"
+    ]
+   ],
+   "date": "21/12"
   }
  ]
 }
