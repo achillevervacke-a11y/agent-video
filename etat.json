@@ -1537,6 +1537,77 @@
     ]
    ],
    "date": "21/12"
+  },
+  {
+   "numero": 31,
+   "titre": "La Règle de la Baguette du Rire 🥖",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 31,
+   "resume": "Dans la ville de Lina, rigoler sans offrir de baguette réveille le gigantesque Monstre Boulanger. Ayant rigolé à une blague sans avoir de pain, Lina doit s'entraîner dur et fabriquer une baguette en urgence. Finalement, le monstre voulait juste faire un sandwich et finit par danser le floss avec toute la ville.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Rire sans donner du pain invoque le Monstre Boulanger",
+   "decor": {
+    "personnages": {
+     "Lina": {
+      "peau": "#f1c27d",
+      "haut": "#ff69b4",
+      "bas": "#333333",
+      "cheveux": "#4a2e00",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 0.95,
+      "accessoires": []
+     },
+     "Tom": {
+      "peau": "#ffdbac",
+      "haut": "#4682b4",
+      "bas": "#111111",
+      "cheveux": "#d4af37",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 0.95,
+      "accessoires": []
+     },
+     "Monstre": {
+      "peau": "#f5deb3",
+      "haut": "#ffffff",
+      "bas": "#8b4513",
+      "cheveux": "#ffffff",
+      "chapeau": "#2747a8",
+      "coiffure": "boule",
+      "taille": 1.2,
+      "accessoires": [
+       "toque"
+      ]
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Dans cette ville on vit dans la bouche d'un crocodile géant.",
+     "https://www.youtube.com/watch?v=3ZX0Ca99QNw"
+    ],
+    [
+     "Dans cette ville on vit sur le dos d'un caméléon géant",
+     "https://www.youtube.com/watch?v=nwhjtXn33Zo"
+    ],
+    [
+     "Dans cette ville, tu ne peux dire que 3 MOTS jusqu’à 18 ANS… 😱",
+     "https://www.youtube.com/watch?v=ZR47tR2tl5Q"
+    ],
+    [
+     "Dans cette ville dire ton prénom te rend riche",
+     "https://www.youtube.com/watch?v=SRqs5ATJstw"
+    ],
+    [
+     "Dans ma ville, tout le monde a un BBL. Moi, je suis plat comme une crêpe 🥞😭",
+     "https://www.youtube.com/watch?v=Tb6KnhjnirA"
+    ]
+   ],
+   "date": "23/12"
   }
  ]
 }
