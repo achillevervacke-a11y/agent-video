@@ -1608,6 +1608,55 @@
     ]
    ],
    "date": "23/12"
+  },
+  {
+   "numero": 32,
+   "titre": "Le Sifflement d'Os",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 32,
+   "resume": "On raconte que siffler dans la forêt la nuit attire une ombre démoniaque. Sacha entend la voix de son frère le supplier de siffler pour l'aider. En cédant à la tentation, Sacha découvre trop tard que la créature s'est déjà introduite chez lui.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Règle du silence nocturne sous peine de malédiction",
+   "decor": {
+    "personnages": {
+     "Sacha": {
+      "peau": "#ffcc99",
+      "haut": "#224477",
+      "bas": "#111122",
+      "cheveux": "#331100",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.0,
+      "accessoires": []
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Si ton frère te chuchote « ne dors pas »… fais semblant de dormir 🌙 (légende algérienne)",
+     "https://www.youtube.com/watch?v=PXK3zNDEsNY"
+    ],
+    [
+     "Le monstre légendaire de chaque pays 🌍👹 Tu y crois ?",
+     "https://www.youtube.com/watch?v=KPF1BbW1800"
+    ],
+    [
+     "L’HISTOIRE DE AISHA KANDISHA",
+     "https://www.youtube.com/watch?v=6VqHOpJQ2zM"
+    ],
+    [
+     "Au Japon…. #horreur #japon #histoire #legende #histoiresdhorreur",
+     "https://www.youtube.com/watch?v=a9IJdlNTncQ"
+    ],
+    [
+     "Le Bonhomme Sept Heures 🔴 Légende qui fait peur",
+     "https://www.youtube.com/watch?v=8a0r0yk8Ikw"
+    ]
+   ],
+   "date": "25/12"
   }
  ]
 }
