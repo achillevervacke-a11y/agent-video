@@ -1657,6 +1657,67 @@
     ]
    ],
    "date": "25/12"
+  },
+  {
+   "numero": 33,
+   "titre": "La Règle de la Ligne Droite 📐",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 33,
+   "resume": "Dans la ville de Yanis, il est strictement interdit de marcher en ligne droite sous peine de réveiller le géant Monstre Compas. En retard pour ses cours, Yanis prend le risque de courir tout droit et se fait attraper. Grâce à un entraînement intensif en huss huss dans la forêt, il développe une force surhumaine pour vaincre le monstre.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Règle absurde de marche en zig-zag et musculation huss huss",
+   "decor": {
+    "personnages": {
+     "Yanis": {
+      "peau": "#f1c27d",
+      "haut": "#0055ff",
+      "bas": "#111111",
+      "cheveux": "#222222",
+      "chapeau": "#2747a8",
+      "coiffure": "houppe",
+      "taille": 1.0,
+      "accessoires": [
+       "casquette"
+      ]
+     },
+     "Habitant": {
+      "peau": "#e0ac69",
+      "haut": "#ff0055",
+      "bas": "#222222",
+      "cheveux": "#553311",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 0.95,
+      "accessoires": []
+     }
+    },
+    "ton": "derision"
+   },
+   "sources": [
+    [
+     "Dans cette ville on vit dans la bouche d'un crocodile géant.",
+     "https://www.youtube.com/watch?v=3ZX0Ca99QNw"
+    ],
+    [
+     "Dans cette ville on vit sur le dos d'un caméléon géant",
+     "https://www.youtube.com/watch?v=nwhjtXn33Zo"
+    ],
+    [
+     "Dans cette ville, le monstre ne voit qu'une seule couleur",
+     "https://www.youtube.com/watch?v=eE5ZlsxxmdY"
+    ],
+    [
+     "Dans cette ville dire ton prénom te rend riche",
+     "https://www.youtube.com/watch?v=SRqs5ATJstw"
+    ],
+    [
+     "dans cette ville il est interdit de dire patrick",
+     "https://www.youtube.com/watch?v=F4wMf8kFfts"
+    ]
+   ],
+   "date": "28/12"
   }
  ]
 }
