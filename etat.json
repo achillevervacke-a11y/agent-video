@@ -1718,6 +1718,77 @@
     ]
    ],
    "date": "28/12"
+  },
+  {
+   "numero": 34,
+   "titre": "La Règle du Parapluie Interdit ☂️",
+   "univers": "monstre",
+   "episode": 1,
+   "serie": 34,
+   "resume": "Lina brise la règle locale en ouvrant un parapluie dans sa maison à cause d'une fuite d'eau. Le terrifiant Monstre Poussin surgit de l'ombre, furieux d'un tel irrespect météo. Lina et son ami Sacha réussissent à le calmer grâce à une danse absurde.",
+   "question": "",
+   "vote": false,
+   "mecanique": "N'ouvre jamais un parapluie à l'intérieur",
+   "decor": {
+    "personnages": {
+     "Lina": {
+      "peau": "#f1c27d",
+      "haut": "#ff4488",
+      "bas": "#222244",
+      "cheveux": "#331100",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "Sacha": {
+      "peau": "#e0ac69",
+      "haut": "#3388ff",
+      "bas": "#111111",
+      "cheveux": "#221100",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.05,
+      "accessoires": [
+       "casquette"
+      ]
+     },
+     "Monstre": {
+      "peau": "#ffee00",
+      "haut": "#ffee00",
+      "bas": "#ffee00",
+      "cheveux": "#ffee00",
+      "chapeau": "#2747a8",
+      "coiffure": "chauve",
+      "taille": 1.2,
+      "accessoires": []
+     }
+    },
+    "ton": "derision"
+   },
+   "sources": [
+    [
+     "Si ton frère te chuchote « ne dors pas »… fais semblant de dormir 🌙 (légende algérienne)",
+     "https://www.youtube.com/watch?v=PXK3zNDEsNY"
+    ],
+    [
+     "Le monstre légendaire de chaque pays 🌍👹 Tu y crois ?",
+     "https://www.youtube.com/watch?v=KPF1BbW1800"
+    ],
+    [
+     "Ce n'est pas le Croque-mitaine qui a parlé : la légende du monstre sous le lit",
+     "https://www.youtube.com/watch?v=3atPnsRyrRQ"
+    ],
+    [
+     "L’HISTOIRE DE AISHA KANDISHA",
+     "https://www.youtube.com/watch?v=6VqHOpJQ2zM"
+    ],
+    [
+     "EL SILBÓN : s'il siffle loin, il est juste à côté 🎶🦴 #shorts  #creepypasta #animation  #elsilbon",
+     "https://www.youtube.com/watch?v=VeX0d458I2Y"
+    ]
+   ],
+   "date": "30/12"
   }
  ]
 }

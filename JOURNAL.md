@@ -4,6 +4,7 @@ Pour en continuer une : Run workflow > « continuer une histoire » > son numér
 
 | N° | Date | Titre | Univers | Épisode | Attend un vote |
 |---|---|---|---|---|---|
+| 34 | 30/12 | La Règle du Parapluie Interdit ☂️ | monstre | 1 | non |
 | 33 | 28/12 | La Règle de la Ligne Droite 📐 | libre | 1 | non |
 | 32 | 25/12 | Le Sifflement d'Os | monstre | 1 | non |
 | 31 | 23/12 | La Règle de la Baguette du Rire 🥖 | libre | 1 | non |
