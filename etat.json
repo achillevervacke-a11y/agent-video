@@ -1789,6 +1789,67 @@
     ]
    ],
    "date": "30/12"
+  },
+  {
+   "numero": 35,
+   "titre": "La Règle du Bâillement 🥱🛏️",
+   "univers": "libre",
+   "episode": 1,
+   "serie": 35,
+   "resume": "Dans la ville de Lina, bâiller sans tapoter sa tête réveille le Monstre Oreiller. Ayant oublié la règle après une blague ennuyeuse de Lucas, Lina doit fuir la créature géante. Grâce à une série de pompes intenses et au bon geste, elle sauve la ville.",
+   "question": "",
+   "vote": false,
+   "mecanique": "Bâiller sans tapoter sa tête réveille le Monstre Oreiller.",
+   "decor": {
+    "personnages": {
+     "Lina": {
+      "peau": "#f1c27d",
+      "haut": "#ff69b4",
+      "bas": "#222222",
+      "cheveux": "#4a2e10",
+      "chapeau": "#2747a8",
+      "coiffure": "long",
+      "taille": 1.0,
+      "accessoires": []
+     },
+     "Lucas": {
+      "peau": "#ffdbac",
+      "haut": "#3366cc",
+      "bas": "#444444",
+      "cheveux": "#111111",
+      "chapeau": "#2747a8",
+      "coiffure": "court",
+      "taille": 1.05,
+      "accessoires": [
+       "casquette"
+      ]
+     }
+    },
+    "ton": "serieux"
+   },
+   "sources": [
+    [
+     "Dans cette ville on vit sur le dos d'un caméléon géant",
+     "https://www.youtube.com/watch?v=nwhjtXn33Zo"
+    ],
+    [
+     "Dans cette ville, le monstre ne voit qu'une seule couleur",
+     "https://www.youtube.com/watch?v=eE5ZlsxxmdY"
+    ],
+    [
+     "dans cette ville il est interdit de dire patrick",
+     "https://www.youtube.com/watch?v=F4wMf8kFfts"
+    ],
+    [
+     "Dans ma ville, tout le monde a un BBL. Moi, je suis plat comme une crêpe 🥞😭",
+     "https://www.youtube.com/watch?v=Tb6KnhjnirA"
+    ],
+    [
+     "Dans cette ville, on boit la mer",
+     "https://www.youtube.com/watch?v=eQ9g6OmdvvQ"
+    ]
+   ],
+   "date": "01/01"
   }
  ]
 }
